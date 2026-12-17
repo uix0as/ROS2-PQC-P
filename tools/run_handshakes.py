@@ -65,6 +65,34 @@ def temperature_c():
     return f"{int(raw) / 1000:.1f}" if raw.isdigit() else ""
 
 
+def cpu_freq_khz():
+    """CPU 0의 현재 동작 주파수(kHz). 읽을 수 없는 환경(예: Docker)에서는 빈 값."""
+    return read_text("/sys/devices/system/cpu/cpu0/cpufreq/scaling_cur_freq")
+
+
+def throttled():
+    """Raspberry Pi의 전압 부족·속도 제한 기록(0x0이면 문제 없음). 다른 기계에서는 빈 값."""
+    try:
+        return subprocess.run(["vcgencmd", "get_throttled"], capture_output=True, text=True,
+                              timeout=5).stdout.strip()
+    except (OSError, subprocess.SubprocessError):
+        return ""
+
+
+def machine_info():
+    cpufreq = "/sys/devices/system/cpu/cpu0/cpufreq/"
+    return {"arch": platform.machine(), "kernel": platform.release(),
+            "cpus": len(os.sched_getaffinity(0)),  # 이 프로세스가 쓸 수 있는 CPU 수
+            "os": read_text("/etc/os-release").split("\n")[0:2],
+            "mem_total": read_text("/proc/meminfo").split("\n")[0],
+            "model": read_text("/proc/device-tree/model").strip("\x00"),
+            "cpu_governor": read_text(cpufreq + "scaling_governor"),
+            "cpu_freq_min_khz": read_text(cpufreq + "scaling_min_freq"),
+            "cpu_freq_max_khz": read_text(cpufreq + "scaling_max_freq"),
+            "temp_c_start": temperature_c(), "throttled_start": throttled(),
+            "loadavg_start": read_text("/proc/loadavg")}
+
+
 def read_trace(path):
     """기록 파일 하나 → (기록 목록, 시각 1회 읽기 비용)"""
     rows, cost = [], ""
@@ -104,7 +132,8 @@ def one_run(args, cond, raw_dir):
     builtin_csv = os.path.normpath(os.path.join(args.pqsec, "../../handshake_times.csv"))
     builtin_before = len(read_text(builtin_csv).splitlines())
 
-    out = {"load1": read_text("/proc/loadavg").split(" ")[0], "temp_c": temperature_c()}
+    out = {"load1": read_text("/proc/loadavg").split(" ")[0], "temp_c": temperature_c(),
+           "freq_khz": cpu_freq_khz()}
     with open(os.path.join(raw_dir, "sub.log"), "w") as fs, \
          open(os.path.join(raw_dir, "pub.log"), "w") as fp:
         sub = subprocess.Popen([os.path.join(args.cyclone, "bin", "HelloworldSubscriber")],
@@ -177,15 +206,13 @@ def main():
     for c in conds:
         if c not in CONDITIONS:
             ap.error(f"모르는 조건: {c}")
+    args.out = os.path.abspath(args.out)  # 두 프로그램은 다른 폴더에서 실행되므로 절대 경로로
     os.makedirs(args.out)  # 이미 있으면 오류: 이전 결과를 덮어쓰지 않는다
 
     meta = {
         "started": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
         "settings": vars(args),
-        "machine": {"arch": platform.machine(), "kernel": platform.release(),
-                    "cpus": os.cpu_count(), "os": read_text("/etc/os-release").split("\n")[0:2],
-                    "mem_total": read_text("/proc/meminfo").split("\n")[0],
-                    "loadavg_start": read_text("/proc/loadavg")},
+        "machine": machine_info(),
         "pqsec_commit": subprocess.run(["git", "-C", args.pqsec, "rev-parse", "HEAD"],
                                        capture_output=True, text=True).stdout.strip(),
         "pqsec_source_modified": subprocess.run(["git", "-C", args.pqsec, "status", "--short"],
@@ -197,7 +224,7 @@ def main():
     fields = (["run", "round", "pos", "condition", "status", "initiator", "pub_exit", "sub_exit",
                "received"] + [p + "_ns" for p in POINTS] +
               [f"cpu_{a}{b}_ns" for a, b in CPU_SEGMENTS] +
-              ["builtin_ms", "stamp_cost_ns", "load1", "temp_c"])
+              ["builtin_ms", "stamp_cost_ns", "load1", "temp_c", "freq_khz"])
     rng = random.Random(args.seed)
     run_no = 0
     with open(os.path.join(args.out, "runs.csv"), "w", newline="") as f:
@@ -217,6 +244,8 @@ def main():
 
     meta["finished"] = datetime.datetime.now().astimezone().isoformat(timespec="seconds")
     meta["machine"]["loadavg_end"] = read_text("/proc/loadavg")
+    meta["machine"]["temp_c_end"] = temperature_c()
+    meta["machine"]["throttled_end"] = throttled()
     with open(os.path.join(args.out, "meta.json"), "w") as f:
         json.dump(meta, f, ensure_ascii=False, indent=2)
 

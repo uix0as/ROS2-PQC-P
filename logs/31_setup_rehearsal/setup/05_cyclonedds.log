@@ -1,0 +1,1085 @@
+=== CycloneDDS Build Configuration ===
+Installation directory: /opt/release/cyclonedds_install
+Version: 0.10.5
+Build type: Release
+Parallel jobs: 4
+Force clean: 1
+===============================
+Creating installation directory...
+
+=== BUILDING CYCLONEDDS 0.10.5 ===
+Cloning CycloneDDS...
+Cloning into 'cyclonedds'...
+Note: switching to '2cdd114cbd18340c606573b4cc8dc20cc161ec5a'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Configuring CycloneDDS...
+-- The C compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Looking for getopt.h
+-- Looking for getopt.h - found
+-- Building with OpenSSL support
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_VISIBILITY - Success
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY
+-- Performing Test COMPILER_HAS_HIDDEN_INLINE_VISIBILITY - Failed
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR
+-- Performing Test COMPILER_HAS_DEPRECATED_ATTR - Success
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for inttypes.h
+-- Looking for inttypes.h - found
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of intmax_t
+-- Check size of intmax_t - done
+-- Looking for stpcpy
+-- Looking for stpcpy - found
+-- Looking for strlcpy
+-- Looking for strlcpy - found
+-- Looking for strlcat
+-- Looking for strlcat - found
+-- Looking for gethostname
+-- Looking for gethostname - found
+-- Looking for inet_ntop
+-- Looking for inet_ntop - found
+-- Looking for inet_pton
+-- Looking for inet_pton - found
+-- Looking for getaddrinfo
+-- Looking for getaddrinfo - found
+-- Looking for gethostbyname_r
+-- Looking for gethostbyname_r - found
+-- Check size of struct sockaddr_in6
+-- Check size of struct sockaddr_in6 - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Looking for clock_gettime in c
+-- Looking for clock_gettime in c - found
+-- Configuring done (1.6s)
+-- Generating done (0.1s)
+-- Build files have been written to: /tmp/tmp.5Towp51rQL/cyclonedds/build
+Building CycloneDDS (using 4 parallel jobs)...
+[  0%] Generating src/md5.c
+[  0%] Building C object src/ucunit/CMakeFiles/ucunit.dir/src/ucunit.c.o
+[  0%] Built target _confgen
+[  0%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/directive.c.o
+[  0%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/atomics.c.o
+[  0%] Generating include/idl/attributes.h
+[  0%] Generating include/idl/endian.h
+[  0%] Generating include/idl/md5.h
+[  0%] Generating include/idl/misc.h
+[  1%] Building C object src/idl/CMakeFiles/idl.dir/src/symbol.c.o
+[  2%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/avl.c.o
+[  3%] Linking C shared library ../../lib/libucunit.so
+[  3%] Built target ucunit
+[  3%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/eval.c.o
+[  3%] Building C object src/idl/CMakeFiles/idl.dir/src/directive.c.o
+[  3%] Building C object src/idl/CMakeFiles/idl.dir/src/expression.c.o
+[  3%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/bswap.c.o
+[  3%] Building C object src/ucunit/CMakeFiles/test_ucunit.dir/tests/test_ucunit.c.o
+[  3%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/io.c.o
+[  3%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/expand.c.o
+[  3%] Linking C executable ../../bin/test_ucunit
+[  3%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/log.c.o
+[  3%] Building C object src/idl/CMakeFiles/idl.dir/src/file.c.o
+[  3%] Built target test_ucunit
+[  4%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/main.c.o
+[  4%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/retcode.c.o
+[  5%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/strtod.c.o
+[  5%] Building C object src/idl/CMakeFiles/idl.dir/src/processor.c.o
+[  5%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/strtol.c.o
+[  5%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_eth.c.o
+[  5%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_ssl.c.o
+[  5%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/mh3.c.o
+[  5%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/environ.c.o
+[  5%] Building C object src/idl/CMakeFiles/idl.dir/src/scanner.c.o
+[  5%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/expand_vars.c.o
+[  5%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_tcp.c.o
+[  5%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/fibheap.c.o
+[  5%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_tran.c.o
+[  6%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/hopscotch.c.o
+[  6%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_udp.c.o
+[  6%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/mbchar.c.o
+[  7%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_raweth.c.o
+[  8%] Building C object src/idl/CMakeFiles/idl.dir/src/string.c.o
+[  8%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/circlist.c.o
+[  8%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_vnet.c.o
+[  8%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/threads.c.o
+[  8%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/string.c.o
+[  8%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/support.c.o
+[  8%] Building C object src/idl/CMakeFiles/idl.dir/src/annotation.c.o
+[  8%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_ipaddr.c.o
+[  8%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sockets.c.o
+[  8%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_mcgroup.c.o
+[  8%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_util.c.o
+[  9%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/md5.c.o
+[ 10%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_omg.c.o
+[ 10%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/xmlparser.c.o
+[ 10%] Building C object src/idl/CMakeFiles/idl.dir/src/scope.c.o
+[ 10%] Building C object src/idl/CMakeFiles/idl.dir/src/tree.c.o
+[ 10%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_portmapping.c.o
+[ 10%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_handshake.c.o
+[ 10%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/ifaddrs.c.o
+[ 10%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/cdtors.c.o
+[ 10%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/random.c.o
+[ 10%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata.c.o
+[ 10%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata_default.c.o
+[ 10%] Building C object src/tools/idlpp/CMakeFiles/idlpp.dir/src/system.c.o
+[ 10%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/time.c.o
+[ 11%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/ifaddrs/posix/ifaddrs.c.o
+[ 11%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata_pserop.c.o
+[ 12%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_serdata_plist.c.o
+[ 12%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sockets/posix/socket.c.o
+[ 12%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype.c.o
+[ 12%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sockets/posix/gethostname.c.o
+[ 12%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/heap/posix/heap.c.o
+[ 12%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype_default.c.o
+[ 12%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/dynlib/posix/dynlib.c.o
+[ 13%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/environ/posix/environ.c.o
+[ 13%] Building C object src/idl/CMakeFiles/idl.dir/src/visit.c.o
+[ 13%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype_pserop.c.o
+[ 13%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/filesystem/posix/filesystem.c.o
+[ 13%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/process/posix/process.c.o
+[ 13%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertype_plist.c.o
+[ 14%] Building C object src/idl/CMakeFiles/idl.dir/src/print.c.o
+[ 14%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/random/posix/random.c.o
+[ 15%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/sync/posix/sync.c.o
+[ 15%] Building C object src/idl/CMakeFiles/idl.dir/src/keylist.c.o
+[ 15%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_sertopic.c.o
+[ 15%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/threads/posix/threads.c.o
+[ 15%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_statistics.c.o
+[ 15%] Building C object src/idl/CMakeFiles/idl.dir/src/hashid.c.o
+[ 15%] Building C object src/idl/CMakeFiles/idl.dir/src/parser.c.o
+[ 15%] Linking C static library ../../../lib/libidlpp.a
+[ 15%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_iid.c.o
+[ 15%] Built target idlpp
+[ 16%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/netstat/linux/netstat.c.o
+[ 16%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_tkmap.c.o
+[ 16%] Building C object src/idl/CMakeFiles/idl.dir/src/md5.c.o
+[ 16%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/time/posix/time.c.o
+[ 16%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_vendor.c.o
+[ 16%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_threadmon.c.o
+[ 16%] Building C object src/ddsrt/CMakeFiles/ddsrt-internal.dir/src/rusage/posix/rusage.c.o
+[ 17%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_rhc.c.o
+[ 17%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_pmd.c.o
+[ 17%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_entity_index.c.o
+[ 17%] Linking C static library ../../lib/libddsrt-internal.a
+[ 17%] Built target ddsrt-internal
+[ 17%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_deadline.c.o
+[ 17%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/cunit_ddsrt.c.o
+[ 17%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/atomics.c.o
+[ 17%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_deliver_locally.c.o
+[ 18%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_plist.c.o
+[ 19%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/environ.c.o
+[ 19%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_cdrstream.c.o
+[ 19%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/heap.c.o
+[ 19%] Linking C shared library ../../lib/libcycloneddsidl.so
+[ 19%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/ifaddrs.c.o
+[ 19%] Built target idl
+[ 19%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/sync.c.o
+[ 19%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/strtoll.c.o
+[ 19%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/cunit_idl.c.o
+[ 20%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/file.c.o
+[ 20%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_config.c.o
+[ 20%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/thread.c.o
+[ 20%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_time.c.o
+[ 20%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/scanner.c.o
+[ 21%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/thread_cleanup.c.o
+[ 21%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_ownip.c.o
+[ 21%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/annotation.c.o
+[ 21%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/string.c.o
+[ 21%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_acknack.c.o
+[ 22%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_list_genptr.c.o
+[ 22%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/log.c.o
+[ 22%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/expression.c.o
+[ 22%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_wraddrset.c.o
+[ 22%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/hopscotch.c.o
+[ 22%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typelib.c.o
+[ 22%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/inheritance.c.o
+[ 22%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/random.c.o
+[ 22%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_entity.c.o
+[ 22%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/retcode.c.o
+[ 22%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/parser.c.o
+[ 23%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/strlcpy.c.o
+[ 23%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_entity_match.c.o
+[ 23%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/socket.c.o
+[ 24%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/typedef.c.o
+[ 24%] Building C object src/ddsrt/tests/CMakeFiles/cunit_ddsrt.dir/select.c.o
+[ 25%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_participant.c.o
+[ 25%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/union.c.o
+[ 25%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_proxy_participant.c.o
+[ 25%] Linking C executable ../../../bin/cunit_ddsrt
+[ 25%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/enum.c.o
+[ 25%] Built target cunit_ddsrt
+[ 25%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_topic.c.o
+[ 25%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/pragma.c.o
+[ 25%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_endpoint.c.o
+[ 25%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/module.c.o
+[ 25%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_proxy_endpoint.c.o
+[ 25%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_addrset.c.o
+[ 26%] Building C object src/idl/tests/CMakeFiles/cunit_idl.dir/forward.c.o
+[ 27%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_bitset_inlines.c.o
+[ 27%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_bswap.c.o
+[ 27%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_ddsi_discovery.c.o
+[ 27%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_debmon.c.o
+[ 27%] Linking C executable ../../../bin/cunit_idl
+[ 27%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_gc.c.o
+[ 27%] Built target cunit_idl
+[ 27%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_init.c.o
+[ 28%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_lat_estim.c.o
+[ 28%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_lease.c.o
+[ 28%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_misc.c.o
+[ 28%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_pcap.c.o
+[ 28%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_qosmatch.c.o
+[ 29%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_radmin.c.o
+[ 29%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_receive.c.o
+[ 29%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_sockwaitset.c.o
+[ 29%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_thread.c.o
+[ 29%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_transmit.c.o
+[ 29%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_inverse_uint32_set.c.o
+[ 30%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_whc.c.o
+[ 30%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_xevent.c.o
+[ 30%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_xmsg.c.o
+[ 30%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/q_freelist.c.o
+[ 30%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/sysdeps.c.o
+[ 31%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_lifespan.c.o
+[ 31%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_xt_typeinfo.c.o
+[ 31%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_xt_typelookup.c.o
+[ 31%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_xt_typemap.c.o
+[ 31%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typelookup.c.o
+[ 31%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typewrap.c.o
+[ 32%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_typebuilder.c.o
+[ 32%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_msg.c.o
+[ 32%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/src/ddsi_security_exchange.c.o
+[ 32%] Building C object src/core/CMakeFiles/ddsc.dir/ddsi/defconfig.c.o
+[ 32%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_alloc.c.o
+[ 33%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_builtin.c.o
+[ 33%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_coherent.c.o
+[ 33%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_participant.c.o
+[ 33%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_reader.c.o
+[ 33%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_writer.c.o
+[ 33%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_init.c.o
+[ 34%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_publisher.c.o
+[ 34%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_rhc.c.o
+[ 34%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_rhc_default.c.o
+[ 34%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_domain.c.o
+[ 34%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_instance.c.o
+[ 35%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_qos.c.o
+[ 35%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_handles.c.o
+[ 35%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_entity.c.o
+[ 35%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_matched.c.o
+[ 35%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_querycond.c.o
+[ 35%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_topic.c.o
+[ 36%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_listener.c.o
+[ 36%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_read.c.o
+[ 36%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_waitset.c.o
+[ 36%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_readcond.c.o
+[ 36%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_guardcond.c.o
+[ 36%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_statistics.c.o
+[ 37%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_subscriber.c.o
+[ 37%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_write.c.o
+[ 37%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_whc.c.o
+[ 37%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_whc_builtintopic.c.o
+[ 37%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_serdata_builtintopic.c.o
+[ 38%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_sertype_builtintopic.c.o
+[ 38%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_data_allocator.c.o
+[ 38%] Building C object src/core/CMakeFiles/ddsc.dir/ddsc/src/dds_loan.c.o
+[ 38%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_serialize.c.o
+[ 38%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_utils.c.o
+[ 38%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_plugins.c.o
+[ 39%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/shared_secret.c.o
+[ 39%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_fsm.c.o
+[ 39%] Building C object src/core/CMakeFiles/ddsc.dir/__/security/core/src/dds_security_timed_cb.c.o
+[ 39%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/atomics.c.o
+[ 39%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/avl.c.o
+[ 40%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/bswap.c.o
+[ 40%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/io.c.o
+[ 40%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/log.c.o
+[ 40%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/retcode.c.o
+[ 40%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/strtod.c.o
+[ 40%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/strtol.c.o
+[ 41%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/mh3.c.o
+[ 41%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/environ.c.o
+[ 41%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/expand_vars.c.o
+[ 41%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/fibheap.c.o
+[ 41%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/hopscotch.c.o
+[ 42%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/threads.c.o
+[ 42%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/circlist.c.o
+[ 42%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/string.c.o
+[ 42%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sockets.c.o
+[ 42%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/md5.c.o
+[ 42%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/xmlparser.c.o
+[ 43%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/ifaddrs.c.o
+[ 43%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/cdtors.c.o
+[ 43%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/random.c.o
+[ 43%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/time.c.o
+[ 43%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/ifaddrs/posix/ifaddrs.c.o
+[ 44%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sockets/posix/socket.c.o
+[ 44%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sockets/posix/gethostname.c.o
+[ 44%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/heap/posix/heap.c.o
+[ 44%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/dynlib/posix/dynlib.c.o
+[ 44%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/environ/posix/environ.c.o
+[ 44%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/filesystem/posix/filesystem.c.o
+[ 45%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/process/posix/process.c.o
+[ 45%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/random/posix/random.c.o
+[ 45%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/sync/posix/sync.c.o
+[ 45%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/threads/posix/threads.c.o
+[ 46%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/netstat/linux/netstat.c.o
+[ 46%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/time/posix/time.c.o
+[ 46%] Building C object src/core/CMakeFiles/ddsc.dir/__/ddsrt/src/rusage/posix/rusage.c.o
+[ 46%] Linking C shared library ../../lib/libddsc.so
+[ 46%] Built target ddsc
+[ 47%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/idlc.c.o
+[ 47%] Building C object src/tools/idlc/tests/CMakeFiles/cunit_idlc.dir/cunit_idlc.c.o
+[ 47%] Building C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control_objects.c.o
+[ 47%] Building C object src/security/builtin_plugins/authentication/CMakeFiles/dds_security_auth.dir/src/authentication.c.o
+[ 47%] Building C object src/tools/idlc/tests/CMakeFiles/cunit_idlc.dir/__/src/plugin.c.o
+[ 47%] Building C object src/tools/idlc/tests/CMakeFiles/cunit_idlc.dir/__/src/generator.c.o
+[ 47%] Building C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control_parser.c.o
+[ 47%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/plugin.c.o
+[ 47%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/options.c.o
+[ 47%] Building C object src/tools/idlc/tests/CMakeFiles/cunit_idlc.dir/__/src/descriptor.c.o
+[ 47%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/generator.c.o
+[ 47%] Building C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control_utils.c.o
+[ 47%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/descriptor.c.o
+[ 48%] Building C object src/security/builtin_plugins/authentication/CMakeFiles/dds_security_auth.dir/src/auth_utils.c.o
+[ 48%] Building C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/src/access_control.c.o
+[ 48%] Building C object src/security/builtin_plugins/authentication/CMakeFiles/dds_security_auth.dir/__/__/openssl/src/openssl_support.c.o
+[ 48%] Linking C shared library ../../../../lib/libdds_security_auth.so
+[ 49%] Building C object src/tools/idlc/tests/CMakeFiles/cunit_idlc.dir/__/src/types.c.o
+[ 49%] Built target dds_security_auth
+[ 49%] Building C object src/tools/idlc/tests/CMakeFiles/cunit_idlc.dir/test_common.c.o
+[ 49%] Building C object src/security/builtin_plugins/access_control/CMakeFiles/dds_security_ac.dir/__/__/openssl/src/openssl_support.c.o
+[ 50%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/types.c.o
+[ 51%] Linking C shared library ../../../../lib/libdds_security_ac.so
+[ 51%] Building C object src/tools/idlc/tests/CMakeFiles/cunit_idlc.dir/descriptor.c.o
+[ 52%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_cipher.c.o
+[ 52%] Built target dds_security_ac
+[ 52%] Building C object src/tools/idlc/tests/CMakeFiles/cunit_idlc.dir/__/src/descriptor_type_meta.c.o
+[ 52%] Building C object src/tools/idlc/CMakeFiles/idlc.dir/src/descriptor_type_meta.c.o
+[ 52%] Building C object src/core/ddsi/tests/CMakeFiles/cunit_ddsi.dir/cunit_ddsi.c.o
+[ 52%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_key_exchange.c.o
+[ 52%] Building C object src/core/ddsi/tests/CMakeFiles/cunit_ddsi.dir/locators.c.o
+[ 52%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_key_factory.c.o
+[ 52%] Building C object src/core/ddsi/tests/CMakeFiles/cunit_ddsi.dir/plist_generic.c.o
+[ 52%] Building C object src/tools/idlc/tests/CMakeFiles/cunit_idlc.dir/type_meta.c.o
+[ 52%] Building C object src/core/ddsi/tests/CMakeFiles/cunit_ddsi.dir/plist.c.o
+[ 52%] Linking C executable ../../../bin/idlc
+[ 52%] Built target idlc
+[ 52%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_objects.c.o
+[ 52%] Building C object src/core/ddsi/tests/CMakeFiles/cunit_ddsi.dir/radmin.c.o
+[ 53%] Building C object examples/listtopics/CMakeFiles/listtopics.dir/listtopics.c.o
+[ 54%] Building C object src/core/ddsi/tests/CMakeFiles/cunit_ddsi.dir/sysdeps.c.o
+[ 54%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_transform.c.o
+[ 54%] Linking C executable ../../bin/listtopics
+[ 55%] Linking C executable ../../../../bin/cunit_idlc
+[ 55%] Built target listtopics
+[ 55%] Building C object src/core/ddsi/tests/CMakeFiles/cunit_ddsi.dir/security_msg.c.o
+[ 55%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/crypto_utils.c.o
+[ 55%] Built target cunit_idlc
+[ 56%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/src/cryptography.c.o
+[ 56%] Linking C executable ../../../../bin/cunit_ddsi
+[ 56%] Built target cunit_ddsi
+[ 56%] Building C object examples/dynsub/CMakeFiles/dynsub.dir/dynsub.c.o
+[ 56%] Building C object src/security/builtin_plugins/cryptographic/CMakeFiles/dds_security_crypto.dir/__/__/openssl/src/openssl_support.c.o
+[ 57%] Generating variouspub_types.c, variouspub_types.h
+[ 57%] Built target variouspub_lib_generate
+[ 57%] Generating ddsperf_types.c, ddsperf_types.h
+[ 57%] Built target ddsperf_types_generate
+[ 57%] Building C object src/security/core/tests/CMakeFiles/dds_security_access_control_wrapper.dir/common/access_control_wrapper.c.o
+[ 57%] Building C object src/security/core/tests/CMakeFiles/dds_security_access_control_wrapper.dir/common/plugin_wrapper_msg_q.c.o
+[ 58%] Linking C executable ../../bin/dynsub
+[ 58%] Linking C shared library ../../../../lib/libdds_security_crypto.so
+[ 58%] Building C object src/security/core/tests/CMakeFiles/dds_security_authentication_wrapper.dir/common/authentication_wrapper.c.o
+[ 58%] Built target dynsub
+[ 58%] Building C object src/security/core/tests/CMakeFiles/dds_security_authentication_wrapper.dir/common/plugin_wrapper_msg_q.c.o
+[ 58%] Built target dds_security_crypto
+[ 58%] Generating SecurityCoreTests.c, SecurityCoreTests.h
+[ 58%] Built target SecurityCoreTests_generate
+[ 58%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/cunit_security_plugins.c.o
+[ 58%] Generating TypeBuilderTypes.c, TypeBuilderTypes.h
+[ 58%] Linking C shared library libdds_security_authentication_wrapper.so
+[ 58%] Linking C shared library libdds_security_access_control_wrapper.so
+[ 58%] Built target TypeBuilderTypes_generate
+[ 59%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/common/src/loader.c.o
+[ 59%] Built target dds_security_authentication_wrapper
+[ 59%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/common/src/handshake_helper.c.o
+[ 59%] Built target dds_security_access_control_wrapper
+[ 59%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/get_authenticated_peer_credential_token/src/get_authenticated_peer_credential_token_utests.c.o
+[ 59%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/process_handshake/src/process_handshake_utests.c.o
+[ 59%] Generating RoundTrip.c, RoundTrip.h
+[ 59%] Built target RoundTrip_generate
+[ 59%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/validate_begin_handshake_reply/src/validate_begin_handshake_reply_utests.c.o
+[ 59%] Generating Space.c, Space.h
+[ 59%] Built target Space_generate
+[ 59%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/validate_begin_handshake_request/src/validate_begin_handshake_request_utests.c.o
+[ 59%] Generating TypesArrayKey.c, TypesArrayKey.h
+[ 59%] Built target TypesArrayKey_generate
+[ 59%] Generating WriteTypes.c, WriteTypes.h
+[ 60%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/validate_local_identity/src/validate_local_identity_utests.c.o
+[ 60%] Built target WriteTypes_generate
+[ 60%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/validate_remote_identity/src/validate_remote_identity_utests.c.o
+[ 60%] Generating InstanceHandleTypes.c, InstanceHandleTypes.h
+[ 60%] Built target InstanceHandleTypes_generate
+[ 60%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/listeners_authentication/src/listeners_authentication_utests.c.o
+[ 60%] Generating RWData.c, RWData.h
+[ 60%] Built target RWData_generate
+[ 60%] Generating CreateWriter.c, CreateWriter.h
+[ 60%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/listeners_access_control/src/listeners_access_control_utests.c.o
+[ 60%] Built target CreateWriter_generate
+[ 60%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/access_control_fnmatch/src/access_control_fnmatch_utests.c.o
+[ 60%] Generating DataRepresentationTypes.c, DataRepresentationTypes.h
+[ 60%] Built target DataRepresentationTypes_generate
+[ 60%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/get_permissions_credential_token/src/get_permissions_credential_token_utests.c.o
+[ 61%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/get_permissions_token/src/get_permissions_token_utests.c.o
+[ 62%] Generating MinXcdrVersion.c, MinXcdrVersion.h
+[ 62%] Built target MinXcdrVersion_generate
+[ 62%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/get_xxx_sec_attributes/src/get_xxx_sec_attributes_utests.c.o
+[ 62%] Generating CdrStreamOptimize.c, CdrStreamOptimize.h
+[ 62%] Built target CdrStreamOptimize_generate
+[ 62%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/validate_local_permissions/src/validate_local_permissions_utests.c.o
+[ 62%] Generating XSpace.c, XSpace.h
+[ 62%] Generating XSpaceEnum.c, XSpaceEnum.h
+[ 63%] Generating XSpaceNoTypeInfo.c, XSpaceNoTypeInfo.h
+[ 63%] Generating XSpaceMustUnderstand.c, XSpaceMustUnderstand.h
+[ 63%] Generating XSpaceTypeConsistencyEnforcement.c, XSpaceTypeConsistencyEnforcement.h
+[ 63%] Built target XSpaceNoTypeInfo_generate
+[ 63%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/validate_remote_permissions/src/validate_remote_permissions_utests.c.o
+[ 63%] Built target XSpace_generate
+[ 63%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/common/src/crypto_helper.c.o
+[ 63%] Building C object src/core/ddsc/tests/CMakeFiles/oneliner.dir/oneliner.c.o
+[ 63%] Generating RhcTypes.c, RhcTypes.h
+[ 63%] Built target RhcTypes_generate
+[ 63%] Building C object src/core/ddsc/tests/CMakeFiles/oneliner.dir/test_oneliner.c.o
+[ 64%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/create_local_datareader_crypto_tokens/src/create_local_datareader_crypto_tokens_utests.c.o
+[ 64%] Generating InitSampleDelivData.c, InitSampleDelivData.h
+[ 64%] Built target InitSampleDeliv_lib_generate
+[ 65%] Building C object src/core/ddsc/tests/CMakeFiles/oneliner.dir/test_util.c.o
+[ 65%] Building C object src/core/ddsc/tests/CMakeFiles/oneliner.dir/RoundTrip.c.o
+[ 65%] Generating HelloWorldData.c, HelloWorldData.h
+[ 65%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/create_local_datawriter_crypto_tokens/src/create_local_datawriter_crypto_tokens_utests.c.o
+[ 65%] Built target HelloWorldData_lib_generate
+[ 65%] Building C object src/core/ddsc/tests/CMakeFiles/oneliner.dir/Space.c.o
+[ 65%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/create_local_participant_crypto_tokens/src/create_local_participant_crypto_tokens_utests.c.o
+[ 65%] Generating RoundTrip.c, RoundTrip.h
+[ 65%] Built target RoundTrip_lib_generate
+[ 65%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/decode_datareader_submessage/src/decode_datareader_submessage_utests.c.o
+[ 65%] Generating Throughput.c, Throughput.h
+[ 65%] Built target Throughput_lib_generate
+[ 65%] Building C object examples/dynsub/CMakeFiles/variouspub.dir/variouspub.c.o
+[ 65%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/decode_datawriter_submessage/src/decode_datawriter_submessage_utests.c.o
+[ 65%] Building C object examples/dynsub/CMakeFiles/variouspub.dir/variouspub_types.c.o
+[ 65%] Linking C executable ../../bin/variouspub
+[ 65%] Built target variouspub
+[ 65%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/decode_rtps_message/src/decode_rtps_message_utests.c.o
+[ 65%] Building C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/ddsperf.c.o
+[ 65%] Linking C executable ../../../../bin/oneliner
+[ 65%] Building C object src/security/core/tests/CMakeFiles/dds_security_cryptography_wrapper.dir/common/cryptography_wrapper.c.o
+[ 65%] Built target oneliner
+[ 65%] Building C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/cputime.c.o
+[ 66%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/decode_serialized_payload/src/decode_serialized_payload_utests.c.o
+[ 66%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/cunit_ddsc.c.o
+[ 66%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/encode_datareader_submessage/src/encode_datareader_submessage_utests.c.o
+[ 66%] Building C object src/security/core/tests/CMakeFiles/dds_security_cryptography_wrapper.dir/common/plugin_wrapper_msg_q.c.o
+[ 67%] Linking C shared library libdds_security_cryptography_wrapper.so
+[ 67%] Built target dds_security_cryptography_wrapper
+[ 67%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/encode_datawriter_submessage/src/encode_datawriter_submessage_utests.c.o
+[ 68%] Building C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/netload.c.o
+[ 68%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/asymdisconnect.c.o
+[ 68%] Building C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/async_listener.c.o
+[ 69%] Building C object src/core/xtests/rhc_torture/CMakeFiles/rhc_torture.dir/rhc_torture.c.o
+[ 69%] Building C object src/tools/ddsperf/CMakeFiles/ddsperf.dir/ddsperf_types.c.o
+[ 69%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/encode_rtps_message/src/encode_rtps_message_utests.c.o
+[ 70%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/basic.c.o
+[ 70%] Linking C executable ../../../bin/ddsperf
+[ 70%] Built target ddsperf
+[ 70%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/builtin_topics.c.o
+[ 70%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/encode_serialized_payload/src/encode_serialized_payload_utests.c.o
+In function 'check_payload_encrypted',
+    inlined from 'check_payload_encoded' at /tmp/tmp.5Towp51rQL/cyclonedds/src/security/builtin_plugins/tests/encode_serialized_payload/src/encode_serialized_payload_utests.c:524:10,
+    inlined from 'encode_serialized_payload_check' at /tmp/tmp.5Towp51rQL/cyclonedds/src/security/builtin_plugins/tests/encode_serialized_payload/src/encode_serialized_payload_utests.c:594:3:
+/tmp/tmp.5Towp51rQL/cyclonedds/src/security/builtin_plugins/tests/encode_serialized_payload/src/encode_serialized_payload_utests.c:509:14: warning: 'encoded_payload._length' may be used uninitialized [-Wmaybe-uninitialized]
+  509 |   if (payload->_length >= plain_buffer->_length)
+      |       ~~~~~~~^~~~~~~~~
+/tmp/tmp.5Towp51rQL/cyclonedds/src/security/builtin_plugins/tests/encode_serialized_payload/src/encode_serialized_payload_utests.c: In function 'encode_serialized_payload_check':
+/tmp/tmp.5Towp51rQL/cyclonedds/src/security/builtin_plugins/tests/encode_serialized_payload/src/encode_serialized_payload_utests.c:546:25: note: 'encoded_payload' declared here
+  546 |   DDS_Security_OctetSeq encoded_payload;
+      |                         ^~~~~~~~~~~~~~~
+In function 'check_payload_encrypted',
+    inlined from 'check_payload_encoded' at /tmp/tmp.5Towp51rQL/cyclonedds/src/security/builtin_plugins/tests/encode_serialized_payload/src/encode_serialized_payload_utests.c:524:10,
+    inlined from 'encode_serialized_payload_check' at /tmp/tmp.5Towp51rQL/cyclonedds/src/security/builtin_plugins/tests/encode_serialized_payload/src/encode_serialized_payload_utests.c:594:3:
+/tmp/tmp.5Towp51rQL/cyclonedds/src/security/builtin_plugins/tests/encode_serialized_payload/src/encode_serialized_payload_utests.c:509:14: warning: 'encoded_payload._length' may be used uninitialized [-Wmaybe-uninitialized]
+  509 |   if (payload->_length >= plain_buffer->_length)
+      |       ~~~~~~~^~~~~~~~~
+/tmp/tmp.5Towp51rQL/cyclonedds/src/security/builtin_plugins/tests/encode_serialized_payload/src/encode_serialized_payload_utests.c: In function 'encode_serialized_payload_check':
+/tmp/tmp.5Towp51rQL/cyclonedds/src/security/builtin_plugins/tests/encode_serialized_payload/src/encode_serialized_payload_utests.c:546:25: note: 'encoded_payload' declared here
+  546 |   DDS_Security_OctetSeq encoded_payload;
+      |                         ^~~~~~~~~~~~~~~
+[ 70%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/cdr.c.o
+[ 70%] Building C object src/core/xtests/initsampledeliv/CMakeFiles/InitSampleDelivPub.dir/publisher.c.o
+[ 71%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/preprocess_secure_submsg/src/preprocess_secure_submsg_utests.c.o
+[ 71%] Building C object src/core/xtests/initsampledeliv/CMakeFiles/InitSampleDelivPub.dir/InitSampleDelivData.c.o
+[ 71%] Linking C executable ../../../../bin/InitSampleDelivPub
+[ 71%] Built target InitSampleDelivPub
+[ 71%] Building C object src/core/xtests/rhc_torture/CMakeFiles/rhc_torture.dir/RhcTypes.c.o
+[ 71%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/config.c.o
+[ 71%] Linking C executable ../../../../bin/rhc_torture
+[ 71%] Built target rhc_torture
+[ 71%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/register_local_datareader/src/register_local_datareader_utests.c.o
+[ 71%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/data_avail_stress.c.o
+[ 71%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/register_local_datawriter/src/register_local_datawriter_utests.c.o
+[ 71%] Building C object src/core/xtests/initsampledeliv/CMakeFiles/InitSampleDelivSub.dir/subscriber.c.o
+[ 72%] Building C object examples/helloworld/CMakeFiles/HelloworldPublisher.dir/publisher.c.o
+[ 73%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/destorder.c.o
+[ 73%] Building C object src/core/xtests/initsampledeliv/CMakeFiles/InitSampleDelivSub.dir/InitSampleDelivData.c.o
+[ 73%] Building C object examples/helloworld/CMakeFiles/HelloworldPublisher.dir/HelloWorldData.c.o
+[ 73%] Linking C executable ../../../../bin/InitSampleDelivSub
+[ 73%] Linking C executable ../../bin/HelloworldPublisher
+[ 74%] Built target InitSampleDelivSub
+[ 74%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/discstress.c.o
+[ 74%] Building C object examples/helloworld/CMakeFiles/HelloworldSubscriber.dir/subscriber.c.o
+[ 74%] Built target HelloworldPublisher
+[ 74%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/register_local_participant/src/register_local_participant_utests.c.o
+[ 74%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/dispose.c.o
+[ 74%] Building C object examples/helloworld/CMakeFiles/HelloworldSubscriber.dir/HelloWorldData.c.o
+[ 75%] Linking C executable ../../bin/HelloworldSubscriber
+[ 75%] Built target HelloworldSubscriber
+[ 75%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/register_matched_remote_datareader/src/register_matched_remote_datareader_utests.c.o
+[ 75%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/domain.c.o
+[ 75%] Building C object examples/roundtrip/CMakeFiles/RoundtripPing.dir/ping.c.o
+[ 75%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/register_matched_remote_datawriter/src/register_matched_remote_datawriter_utests.c.o
+[ 75%] Building C object examples/roundtrip/CMakeFiles/RoundtripPong.dir/pong.c.o
+[ 75%] Building C object examples/roundtrip/CMakeFiles/RoundtripPing.dir/RoundTrip.c.o
+[ 76%] Building C object examples/roundtrip/CMakeFiles/RoundtripPong.dir/RoundTrip.c.o
+[ 76%] Linking C executable ../../bin/RoundtripPing
+[ 76%] Linking C executable ../../bin/RoundtripPong
+[ 76%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/domain_torture.c.o
+[ 77%] Built target RoundtripPing
+[ 77%] Built target RoundtripPong
+[ 78%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/register_matched_remote_participant/src/register_matched_remote_participant_utests.c.o
+[ 78%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/set_remote_datareader_crypto_tokens/src/set_remote_datareader_crypto_tokens_utests.c.o
+[ 79%] Building C object examples/throughput/CMakeFiles/ThroughputPublisher.dir/publisher.c.o
+[ 79%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/entity_api.c.o
+[ 79%] Building C object examples/throughput/CMakeFiles/ThroughputPublisher.dir/Throughput.c.o
+[ 79%] Linking C executable ../../bin/ThroughputPublisher
+[ 79%] Building C object examples/throughput/CMakeFiles/ThroughputSubscriber.dir/subscriber.c.o
+[ 79%] Built target ThroughputPublisher
+[ 79%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/set_remote_datawriter_crypto_tokens/src/set_remote_datawriter_crypto_tokens_utests.c.o
+[ 80%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/entity_hierarchy.c.o
+[ 80%] Building C object examples/throughput/CMakeFiles/ThroughputSubscriber.dir/Throughput.c.o
+[ 81%] Linking C executable ../../bin/ThroughputSubscriber
+[ 81%] Built target ThroughputSubscriber
+[ 81%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/set_remote_participant_crypto_tokens/src/set_remote_participant_crypto_tokens_utests.c.o
+[ 81%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/entity_status.c.o
+[ 81%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/cunit_security_core.c.o
+[ 81%] Building C object src/security/builtin_plugins/tests/CMakeFiles/cunit_security_plugins.dir/__/__/openssl/src/openssl_support.c.o
+[ 81%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/fsm.c.o
+[ 81%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/filter.c.o
+[ 82%] Linking C executable ../../../../bin/cunit_security_plugins
+[ 82%] Built target cunit_security_plugins
+[ 82%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/timed_cb.c.o
+[ 82%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/instance_get_key.c.o
+[ 82%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/security_utils.c.o
+[ 83%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/common/security_config_test_utils.c.o
+[ 83%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/instance_handle.c.o
+[ 83%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/common/test_utils.c.o
+[ 84%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/listener.c.o
+[ 84%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/common/cert_utils.c.o
+[ 84%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/liveliness.c.o
+[ 84%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/loan.c.o
+[ 84%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/authentication.c.o
+[ 84%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/multi_sertopic.c.o
+[ 84%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/access_control.c.o
+[ 84%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/participant.c.o
+[ 85%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/builtintopic.c.o
+[ 85%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/config.c.o
+[ 85%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/pp_lease_dur.c.o
+[ 85%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/crypto.c.o
+[ 86%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/publisher.c.o
+[ 86%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/deserialize.c.o
+[ 86%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/qos.c.o
+[ 86%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/qosmatch.c.o
+[ 86%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/handshake.c.o
+[ 86%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/querycondition.c.o
+[ 86%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/plugin_loading.c.o
+[ 87%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/secure_communication.c.o
+[ 87%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/SecurityCoreTests.c.o
+[ 87%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/guardcondition.c.o
+[ 88%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/readcondition.c.o
+[ 88%] Building C object src/security/core/tests/CMakeFiles/cunit_security_core.dir/__/__/openssl/src/openssl_support.c.o
+[ 88%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/reader.c.o
+[ 88%] Linking C executable ../../../../bin/cunit_security_core
+[ 88%] Built target cunit_security_core
+[ 88%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/reader_iterator.c.o
+[ 88%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/read_instance.c.o
+[ 88%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/register.c.o
+[ 88%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/subscriber.c.o
+[ 89%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/take_instance.c.o
+[ 89%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/time.c.o
+[ 89%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/topic.c.o
+[ 89%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/topic_find_local.c.o
+[ 89%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/transientlocal.c.o
+[ 90%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/types.c.o
+[ 90%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/uninitialized.c.o
+[ 90%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/unregister.c.o
+[ 90%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/unsupported.c.o
+[ 90%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/userdata.c.o
+[ 90%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/waitset.c.o
+[ 91%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/waitset_torture.c.o
+[ 91%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/whc.c.o
+[ 91%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/write.c.o
+[ 91%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/write_various_types.c.o
+[ 91%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/writer.c.o
+[ 91%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/test_util.c.o
+[ 92%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/test_common.c.o
+[ 92%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/test_oneliner.c.o
+[ 92%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/cdrstream.c.o
+[ 92%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/lifespan.c.o
+[ 92%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/deadline.c.o
+[ 93%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/xtypes.c.o
+[ 93%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/data_representation.c.o
+[ 93%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/typebuilder.c.o
+[ 93%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/typelookup.c.o
+[ 93%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/topic_discovery.c.o
+[ 93%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/topic_find_global.c.o
+[ 94%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/RoundTrip.c.o
+[ 94%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/Space.c.o
+[ 94%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/TypesArrayKey.c.o
+[ 94%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/WriteTypes.c.o
+[ 94%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/InstanceHandleTypes.c.o
+[ 95%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/RWData.c.o
+[ 95%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/CreateWriter.c.o
+[ 95%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/DataRepresentationTypes.c.o
+[ 95%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/MinXcdrVersion.c.o
+[ 95%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/CdrStreamOptimize.c.o
+[ 95%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/XSpace.c.o
+[ 96%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/XSpaceEnum.c.o
+[ 96%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/XSpaceMustUnderstand.c.o
+[ 96%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/XSpaceTypeConsistencyEnforcement.c.o
+[ 96%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/XSpaceNoTypeInfo.c.o
+[ 96%] Building C object src/core/ddsc/tests/CMakeFiles/cunit_ddsc.dir/TypeBuilderTypes.c.o
+[ 97%] Linking C executable ../../../../bin/cunit_ddsc
+[100%] Built target cunit_ddsc
+Installing CycloneDDS...
+[  1%] Built target ucunit
+[  1%] Built target test_ucunit
+[  2%] Built target idlpp
+[  2%] Built target _confgen
+[ 30%] Built target ddsc
+[ 33%] Built target idl
+[ 35%] Built target idlc
+[ 37%] Built target cunit_idlc
+[ 37%] Built target ddsperf_types_generate
+[ 38%] Built target ddsperf
+[ 45%] Built target ddsrt-internal
+[ 48%] Built target cunit_ddsrt
+[ 51%] Built target cunit_idl
+[ 52%] Built target dds_security_ac
+[ 52%] Built target dds_security_access_control_wrapper
+[ 53%] Built target dds_security_auth
+[ 53%] Built target dds_security_authentication_wrapper
+[ 55%] Built target dds_security_crypto
+[ 56%] Built target dds_security_cryptography_wrapper
+[ 56%] Built target SecurityCoreTests_generate
+[ 59%] Built target cunit_security_core
+[ 67%] Built target cunit_security_plugins
+[ 68%] Built target cunit_ddsi
+[ 68%] Built target TypeBuilderTypes_generate
+[ 68%] Built target RoundTrip_generate
+[ 68%] Built target Space_generate
+[ 68%] Built target TypesArrayKey_generate
+[ 68%] Built target WriteTypes_generate
+[ 68%] Built target InstanceHandleTypes_generate
+[ 68%] Built target RWData_generate
+[ 68%] Built target CreateWriter_generate
+[ 68%] Built target DataRepresentationTypes_generate
+[ 69%] Built target MinXcdrVersion_generate
+[ 69%] Built target CdrStreamOptimize_generate
+[ 69%] Built target XSpace_generate
+[ 70%] Built target XSpaceNoTypeInfo_generate
+[ 88%] Built target cunit_ddsc
+[ 89%] Built target oneliner
+[ 89%] Built target RhcTypes_generate
+[ 90%] Built target rhc_torture
+[ 90%] Built target InitSampleDeliv_lib_generate
+[ 90%] Built target InitSampleDelivPub
+[ 91%] Built target InitSampleDelivSub
+[ 91%] Built target HelloWorldData_lib_generate
+[ 92%] Built target HelloworldPublisher
+[ 93%] Built target HelloworldSubscriber
+[ 93%] Built target RoundTrip_lib_generate
+[ 94%] Built target RoundtripPing
+[ 95%] Built target RoundtripPong
+[ 95%] Built target Throughput_lib_generate
+[ 96%] Built target ThroughputPublisher
+[ 97%] Built target ThroughputSubscriber
+[ 98%] Built target listtopics
+[ 99%] Built target dynsub
+[100%] Built target variouspub_lib_generate
+[100%] Built target variouspub
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /opt/release/cyclonedds_install/lib/cmake/CycloneDDS/CycloneDDSConfig.cmake
+-- Installing: /opt/release/cyclonedds_install/lib/cmake/CycloneDDS/CycloneDDSConfigVersion.cmake
+-- Installing: /opt/release/cyclonedds_install/lib/cmake/CycloneDDS/CycloneDDSTargets.cmake
+-- Installing: /opt/release/cyclonedds_install/lib/cmake/CycloneDDS/CycloneDDSTargets-release.cmake
+-- Installing: /opt/release/cyclonedds_install/lib/pkgconfig/CycloneDDS.pc
+-- Installing: /opt/release/cyclonedds_install/include/idlc
+-- Installing: /opt/release/cyclonedds_install/include/idlc/generator.h
+-- Installing: /opt/release/cyclonedds_install/include/idlc/options.h
+-- Installing: /opt/release/cyclonedds_install/bin/idlc
+-- Set non-toolchain portion of runtime path of "/opt/release/cyclonedds_install/bin/idlc" to "$ORIGIN/../lib"
+-- Installing: /opt/release/cyclonedds_install/lib/cmake/CycloneDDS/idlc/Generate.cmake
+-- Installing: /opt/release/cyclonedds_install/bin/ddsperf
+-- Set non-toolchain portion of runtime path of "/opt/release/cyclonedds_install/bin/ddsperf" to "$ORIGIN/../lib"
+-- Up-to-date: /opt/release/cyclonedds_install/include
+-- Installing: /opt/release/cyclonedds_install/include/dds
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/bswap.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/xmlparser.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/environ.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/countargs.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/ifaddrs.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/iovec.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/avl.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/sync.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/static_assert.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/hopscotch.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/md5.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/strtod.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/threads
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/threads/posix.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/threads/windows.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/threads/freertos.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/arch.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/misc.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/process.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/fibheap.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/time
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/time/freertos.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/endian.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/attributes.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/filesystem.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/log.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/mh3.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/sockets.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/align.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/random.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/cdtors.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/dynlib.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/rusage.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/heap.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/sockets
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/sockets/posix.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/sockets/windows.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/atomics
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/atomics/arm.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/atomics/sun.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/atomics/msvc.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/atomics/gcc.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/expand_vars.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/io.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/time.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/sync
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/sync/posix.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/sync/windows.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/sync/freertos.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/filesystem
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/filesystem/posix.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/filesystem/windows.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/netstat.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/types.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/retcode.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/string.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/circlist.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/strtol.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/sched.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/types
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/types/posix.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/types/vxworks.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/types/windows.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/threads.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsrt/atomics.h
+-- Up-to-date: /opt/release/cyclonedds_install/include
+-- Up-to-date: /opt/release/cyclonedds_install/include/dds
+-- Installing: /opt/release/cyclonedds_install/include/dds/version.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/features.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/config.h
+-- Installing: /opt/release/cyclonedds_install/include/idl
+-- Installing: /opt/release/cyclonedds_install/include/idl/visit.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/symbol.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/tree.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/file.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/stream.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/scope.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/retcode.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/string.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/expression.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/processor.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/print.h
+-- Up-to-date: /opt/release/cyclonedds_install/include/idl
+-- Installing: /opt/release/cyclonedds_install/include/idl/version.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/md5.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/misc.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/endian.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/attributes.h
+-- Installing: /opt/release/cyclonedds_install/include/idl/export.h
+-- Installing: /opt/release/cyclonedds_install/lib/libcycloneddsidl.so.0.10.5
+-- Installing: /opt/release/cyclonedds_install/lib/libcycloneddsidl.so.0
+-- Set non-toolchain portion of runtime path of "/opt/release/cyclonedds_install/lib/libcycloneddsidl.so.0.10.5" to "$ORIGIN/../lib"
+-- Installing: /opt/release/cyclonedds_install/lib/libcycloneddsidl.so
+-- Up-to-date: /opt/release/cyclonedds_install/include
+-- Up-to-date: /opt/release/cyclonedds_install/include/dds
+-- Installing: /opt/release/cyclonedds_install/include/dds/security
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/dds_security_api_cryptography.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/dds_security_api_authentication.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/dds_security_api.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/dds_security_api_access_control.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/dds_security_api_err.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/dds_security_api_types.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/dds_security_api_defs.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/core/
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/core//dds_security_plugins.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/core//dds_security_serialize.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/core//dds_security_types.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/core//dds_security_fsm.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/core//dds_security_utils.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/core//dds_security_timed_cb.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/security/core//shared_secret.h
+-- Installing: /opt/release/cyclonedds_install/lib/libdds_security_ac.so
+-- Set non-toolchain portion of runtime path of "/opt/release/cyclonedds_install/lib/libdds_security_ac.so" to "$ORIGIN/../lib"
+-- Installing: /opt/release/cyclonedds_install/lib/libdds_security_auth.so
+-- Set non-toolchain portion of runtime path of "/opt/release/cyclonedds_install/lib/libdds_security_auth.so" to "$ORIGIN/../lib"
+-- Installing: /opt/release/cyclonedds_install/lib/libdds_security_crypto.so
+-- Set non-toolchain portion of runtime path of "/opt/release/cyclonedds_install/lib/libdds_security_crypto.so" to "$ORIGIN/../lib"
+-- Up-to-date: /opt/release/cyclonedds_install/include
+-- Up-to-date: /opt/release/cyclonedds_install/include/dds
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_xt_impl.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_ddsi_discovery.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_config_impl.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_serdata_plist.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_ownip.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_deliver_locally.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_transmit.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_xevent.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_sertopic.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_entity.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_statistics.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_handshake.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_ssl.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_serdata.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_tcp.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_builtin_topic_if.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_typebuilder.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_ipaddr.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_typewrap.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_tran.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_typelib.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_wraddrset.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_bitset.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_list_tmpl.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_xt_typeinfo.idl
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_qosmatch.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_participant.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_freelist.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_addrset.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_rtps.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_portmapping.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_xt_typeinfo.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_tkmap.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_log.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_cfgelems.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_xqos.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_list_genptr.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_deadline.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_sertype.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_inverse_uint32_set.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_hbcontrol.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_threadmon.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_raweth.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_plist.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_proxy_endpoint.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_gc.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_serdata_pserop.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_udp.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_security_exchange.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_sockwaitset.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_xt_typelookup.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_security_util.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_plist_generic.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_lease.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_xmsg.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_proxy_participant.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_guid.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_feature_check.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_iid.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_init.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_security_msg.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_entity_match.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_serdata_default.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_topic.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_pcap.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_thread.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_whc.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_time.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_bswap.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_acknack.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_endpoint.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_debmon.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_vendor.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_rhc.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_xt_typemap.idl
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_lifespan.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_config.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_radmin.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_xt_typelookup.idl
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/sysdeps.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_locator.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_shm_transport.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_entity_index.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_protocol.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_keyhash.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_typelookup.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_lat_estim.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_cdrstream.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_domaingv.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_vnet.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_mcgroup.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_misc.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_xt_typemap.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_security_omg.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_receive.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/q_unused.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_cfgunits.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsi/ddsi_pmd.h
+-- Up-to-date: /opt/release/cyclonedds_install/include
+-- Up-to-date: /opt/release/cyclonedds_install/include/dds
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_basic_types.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_loan_api.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_public_status.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_public_listener.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_data_allocator.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_opcodes.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_public_qosdefs.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_rhc.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_public_qos.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_public_alloc.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_statistics.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_internal_api.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_public_error.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/ddsc/dds_public_impl.h
+-- Installing: /opt/release/cyclonedds_install/include/dds/dds.h
+-- Installing: /opt/release/cyclonedds_install/include/ddsc
+-- Installing: /opt/release/cyclonedds_install/include/ddsc/dds.h
+-- Up-to-date: /opt/release/cyclonedds_install/include
+-- Up-to-date: /opt/release/cyclonedds_install/include/dds
+-- Installing: /opt/release/cyclonedds_install/include/dds/export.h
+-- Installing: /opt/release/cyclonedds_install/lib/libddsc.so.0.10.5
+-- Installing: /opt/release/cyclonedds_install/lib/libddsc.so.0
+-- Set non-toolchain portion of runtime path of "/opt/release/cyclonedds_install/lib/libddsc.so.0.10.5" to "$ORIGIN/../lib"
+-- Installing: /opt/release/cyclonedds_install/lib/libddsc.so
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/helloworld/HelloWorldData.idl
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/helloworld/publisher.c
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/helloworld/subscriber.c
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/helloworld/CMakeLists.txt
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/helloworld/readme.rst
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/roundtrip/RoundTrip.idl
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/roundtrip/ping.c
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/roundtrip/pong.c
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/roundtrip/CMakeLists.txt
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/roundtrip/readme.rst
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/throughput/Throughput.idl
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/throughput/publisher.c
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/throughput/subscriber.c
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/throughput/CMakeLists.txt
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/throughput/readme.rst
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/listtopics/listtopics.c
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/listtopics/CMakeLists.txt
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/listtopics/readme.rst
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/dynsub/dynsub.c
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/dynsub/CMakeLists.txt
+-- Installing: /opt/release/cyclonedds_install/share/CycloneDDS/examples/dynsub/readme.rst
+-- Installing: /opt/release/cyclonedds_install/share/doc/CycloneDDS/CONTRIBUTING.md
+-- Installing: /opt/release/cyclonedds_install/share/doc/CycloneDDS/CYCLONEDDS_QUALITY_DECLARATION.md
+-- Installing: /opt/release/cyclonedds_install/share/doc/CycloneDDS/LICENSE
+-- Installing: /opt/release/cyclonedds_install/share/doc/CycloneDDS/NOTICE.md
+-- Installing: /opt/release/cyclonedds_install/share/doc/CycloneDDS/README.md
+-- Installing: /opt/release/cyclonedds_install/share/doc/CycloneDDS/CHANGELOG.rst
+
+=== BUILDING HELLOWORLD EXAMPLE ===
+Building HelloWorld example...
+CMake Warning (dev) at CMakeLists.txt:12 (project):
+  cmake_minimum_required() should be called prior to this top-level project()
+  call.  Please see the cmake-commands(7) manual for usage documentation of
+  both commands.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- The C compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/tmp.5Towp51rQL/cyclonedds/helloworld/build_example
+[ 11%] Generating HelloWorldData.c, HelloWorldData.h
+[ 11%] Built target HelloWorldData_lib_generate
+[ 44%] Building C object CMakeFiles/HelloworldPublisher.dir/publisher.c.o
+[ 44%] Building C object CMakeFiles/HelloworldSubscriber.dir/HelloWorldData.c.o
+[ 44%] Building C object CMakeFiles/HelloworldPublisher.dir/HelloWorldData.c.o
+[ 55%] Building C object CMakeFiles/HelloworldSubscriber.dir/subscriber.c.o
+[ 66%] Linking C executable HelloworldPublisher
+[ 77%] Linking C executable HelloworldSubscriber
+[ 88%] Built target HelloworldPublisher
+[100%] Built target HelloworldSubscriber
+Installing HelloWorld example binaries...
+✓ HelloWorld example built and installed
+
+=== VERIFYING INSTALLATION ===
+✓ CycloneDDS library installed
+✓ Headers installed
+✓ HelloWorld example installed
+✓ Performance tools installed
+
+=== BUILD COMPLETED SUCCESSFULLY ===
+
+Installation directory: /opt/release/cyclonedds_install
+Library path: /opt/release/cyclonedds_install/lib
+Headers path: /opt/release/cyclonedds_install/include
+Tools path: /opt/release/cyclonedds_install/bin
+
+To test CycloneDDS:
+  export LD_LIBRARY_PATH=/opt/release/cyclonedds_install/lib:$LD_LIBRARY_PATH
+  /opt/release/cyclonedds_install/bin/HelloworldPublisher &
+  /opt/release/cyclonedds_install/bin/HelloworldSubscriber
+
+For CMake projects:
+  -DCYCLONEDDS_PATH=/opt/release/cyclonedds_install
+
+Version installed: 0.10.5

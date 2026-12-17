@@ -86,7 +86,9 @@ def main(bench_path, runs_path=None):
 
     if hs:
         print("[3] 계산 구간 합: 고전 대비 증가량 (ms)")
-        print("    구간 합의 실측값은 세 조합 모두 첫 호출(spin: CPU를 깨운 뒤)과 첫 호출(idle: 0.3초 쉰 뒤) 사이에 있다.")
+        inside = [m for m in MODES if totals[m][1] <= totals[m][3] <= totals[m][2]]
+        print("    구간 합의 실측값이 첫 호출(spin: CPU를 깨운 뒤)과 첫 호출(idle: 0.3초 쉰 뒤) 사이에 있는 조합: "
+              + (", ".join(inside) if inside else "없음") + f" ({len(inside)}/{len(MODES)})")
         print("    실제 핸드셰이크 직전의 CPU 상태를 벤치마크가 정확히 재현하지 못하므로 덧셈으로 나누지 않는다.")
         c = totals["classical"]
         print(f"  {'조합':<10}{'반복 호출':>10}{'첫 호출(spin)':>14}{'첫 호출(idle)':>14}{'핸드셰이크 실측':>16}"
