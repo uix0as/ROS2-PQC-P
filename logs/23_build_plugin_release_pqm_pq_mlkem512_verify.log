@@ -1,0 +1,107 @@
+=== PQSec DDS Plugin Build Configuration ===
+CycloneDDS path: /opt/release/cyclonedds_install
+liboqs path: /opt/oqs_openssl3/.local
+OQS provider path: /opt/oqs_openssl3
+Build type: Debug
+Parallel jobs: 8
+PQ Crypto: ON
+KEM Algorithm: mlkem512
+PQ Debug level: INFO
+Force clean: 1
+===============================
+Checking dependencies...
+✓ CycloneDDS found
+✓ OQS provider found
+✓ liboqs found
+Force clean requested - removing existing build...
+
+=== BUILDING PQSEC DDS PLUGIN ===
+Configuring plugin with KEM algorithm: mlkem512, debug level: INFO...
+Running cmake with args: -DCYCLONEDDS_PATH=/opt/release/cyclonedds_install -DLIBOQS_PATH=/opt/oqs_openssl3/.local -DENABLE_PQ_CRYPTO=ON -DSELECTED_KEM_ALGORITHM=mlkem512 -DPQ_DEBUG_LEVEL=INFO -DOPENSSL_PATH=/opt/oqs_openssl3/.local -DOQS_PROVIDER_PATH=/opt/oqs_openssl3 -DCMAKE_PREFIX_PATH=/opt/release/cyclonedds_install
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- PQ-DDS Debug Level: INFO (3)
+-- Selected KEM Algorithm: mlkem512
+-- Using provided OpenSSL path: /opt/oqs_openssl3/.local
+-- Found OpenSSL: /opt/oqs_openssl3/.local/lib/libcrypto.so (found version "3.5.0")  
+-- ✓ Using CycloneDDS modern CMake targets
+-- Got include dirs from target: /opt/release/cyclonedds_install/include
+-- OpenSSL_VERSION: 
+-- OpenSSL include directory: /opt/oqs_openssl3/.local/include
+-- OpenSSL libraries: /opt/oqs_openssl3/.local/lib/libssl.so;/opt/oqs_openssl3/.local/lib/libcrypto.so
+-- CycloneDDS include directories: /opt/release/cyclonedds_install/include
+-- CycloneDDS target: CycloneDDS::ddsc
+-- liboqs include: /opt/oqs_openssl3/.local/include
+-- liboqs library: /opt/oqs_openssl3/.local/lib/liboqs.so
+-- OQS Provider path: /opt/oqs_openssl3
+-- OQS Provider name: oqsprovider
+-- OQS OpenSSL config: /opt/oqs_openssl3/.local/.local/ssl/openssl.cnf
+-- ✓ Found CycloneDDS heap.h header
+-- PQ_CRYPTO is enabled.
+-- Legacy debug mode is disabled.
+-- PQ-DDS logging enabled (default level: INFO)
+-- Configuring done (0.2s)
+-- Generating done (0.0s)
+-- Build files have been written to: /opt/pqsec-dds/src/build
+Building plugin (using 8 parallel jobs)...
+[ 25%] Building C object CMakeFiles/dds_pqsec.dir/auth_algs.c.o
+[ 12%] Building C object CMakeFiles/dds_pqsec.dir/authentication.c.o
+[ 50%] Building C object CMakeFiles/dds_pqsec.dir/auth_utils.c.o
+[ 62%] Building C object CMakeFiles/dds_pqsec.dir/debug.c.o
+[ 37%] Building C object CMakeFiles/dds_pqsec.dir/bench_hook.c.o
+[ 75%] Building C object CMakeFiles/dds_pqsec.dir/openssl/src/openssl_support.c.o
+[ 87%] Building C object CMakeFiles/dds_pqsec.dir/pqm_trace.c.o
+[100%] Linking C shared library lib/libdds_pqsec.so
+[100%] Built target dds_pqsec
+
+=== VERIFYING BUILD ===
+✓ Plugin library built: lib/libdds_pqsec.so
+Checking plugin dependencies...
+✓ All dependencies satisfied
+
+=== BUILD COMPLETED SUCCESSFULLY ===
+
+Plugin library: /opt/pqsec-dds/src/build/lib/libdds_pqsec.so
+Build type: Debug
+Configuration:
+  PQ Crypto: ON
+  KEM Algorithm: mlkem512
+  PQ Debug Level: INFO (compile-time default)
+
+KEM Info: ML-KEM-512 (128-bit security, smallest keys/ciphertexts)
+
+=== DEBUG CONFIGURATION ===
+Compile-time debug level: INFO
+
+Runtime debug control (can override compile-time default):
+  export PQ_DEBUG_LEVEL=TRACE    # Set to TRACE level
+  export PQ_DEBUG_LEVEL=INFO     # Set to INFO level
+  export PQ_DEBUG_LEVEL=ERROR    # Set to ERROR level only
+  export PQ_DEBUG_LEVEL=NONE     # Disable all debug output
+
+Debug level hierarchy (higher includes lower):
+  NONE < ERROR < WARN < INFO < TRACE < DATA
+
+To test the plugin:
+  1. Set up environment:
+     source /opt/oqs_openssl3/setup_env.sh
+     export LD_LIBRARY_PATH=/opt/release/cyclonedds_install/lib:$LD_LIBRARY_PATH
+     export LD_LIBRARY_PATH=/opt/pqsec-dds/src/build/lib:$LD_LIBRARY_PATH
+
+  2. Set debug level (optional):
+     export PQ_DEBUG_LEVEL=TRACE
+
+  3. Set CycloneDDS config:
+     export CYCLONEDDS_URI=path/to/custom_auth_plugin.xml
+
+  4. Run your DDS applications

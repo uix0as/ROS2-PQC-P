@@ -1,0 +1,124 @@
+diff --git a/src/CMakeLists.txt b/src/CMakeLists.txt
+index e13f2f8..9ddc2e2 100644
+--- a/src/CMakeLists.txt
++++ b/src/CMakeLists.txt
+@@ -234,6 +234,7 @@ add_library(dds_pqsec SHARED
+     auth_utils.c
+     bench_hook.c
+     debug.c                              # Use correct filename
++    pqm_trace.c                          # 측정용 추가
+     openssl/src/openssl_support.c
+ )
+ 
+diff --git a/src/authentication.c b/src/authentication.c
+index 3757d0d..8da9614 100644
+--- a/src/authentication.c
++++ b/src/authentication.c
+@@ -36,6 +36,7 @@
+ #include "dds/security/dds_security_api_types.h"
+ #include "dds/security/openssl_support.h"
+ #include "debug.h"
++#include "pqm_trace.h" /* 측정용 추가: 단계 시각 기록 */
+ 
+ #ifdef MEASURE_HANDSHAKE_TIME
+ #include "bench_hook.h"
+@@ -1541,6 +1542,8 @@ begin_handshake_request(dds_security_authentication *instance,
+                         const DDS_Security_IdentityHandle replier_identity_handle,
+                         const DDS_Security_OctetSeq *serialized_local_participant_data,
+                         DDS_Security_SecurityException *ex) {
++    pqm_stamp pqm_in;
++    pqm_now(&pqm_in); /* T1 시각: 개시자가 Request를 만들기 시작 */
+     DBG_HANDSHAKE("begin_handshake_request called (initiator=0x%lx, replier=0x%lx)\n",
+                   (unsigned long)initiator_identity_handle, (unsigned long)replier_identity_handle);
+ 
+@@ -1624,6 +1627,8 @@ begin_handshake_request(dds_security_authentication *instance,
+                   (unsigned long)HANDSHAKE_HANDLE(handshake));
+     }
+ 
++    pqm_record("T1", &pqm_in, (int64_t)HANDSHAKE_HANDLE(handshake), &localIdent->adjustedGUID, &remoteIdent->guid);
++
+ #ifdef MEASURE_HANDSHAKE_TIME
+     if (handshake->created_in == CREATEDREQUEST) {
+         clock_gettime(CLOCK_MONOTONIC, &start);
+@@ -1769,6 +1774,8 @@ begin_handshake_request(dds_security_authentication *instance,
+     DBG_HANDSHAKE("Leaving begin_handshake_request with handle: 0x%lx\n",
+                   (unsigned long)*handshake_handle);
+ 
++    /* T2: Request 완성 */
++    pqm_mark("T2", (int64_t)*handshake_handle, &localIdent->adjustedGUID, &remoteIdent->guid);
+     return DDS_SECURITY_VALIDATION_PENDING_HANDSHAKE_MESSAGE;
+ 
+ err_get_public_key:
+@@ -2671,6 +2678,8 @@ begin_handshake_reply(dds_security_authentication *instance,
+                       const DDS_Security_IdentityHandle replier_identity_handle,
+                       const DDS_Security_OctetSeq *serialized_local_participant_data,
+                       DDS_Security_SecurityException *ex) {
++    pqm_stamp pqm_in;
++    pqm_now(&pqm_in); /* T3 시각: 응답자가 Request를 받아 처리 시작 */
+ 
+     DBG_HANDSHAKE("begin_handshake_reply called (initiator=0x%lx, replier=0x%lx)\n",
+                   (unsigned long)initiator_identity_handle, (unsigned long)replier_identity_handle);
+@@ -2767,6 +2776,8 @@ begin_handshake_reply(dds_security_authentication *instance,
+                   (unsigned long)HANDSHAKE_HANDLE(handshake));
+     }
+ 
++    pqm_record("T3", &pqm_in, (int64_t)HANDSHAKE_HANDLE(handshake), &localIdent->adjustedGUID, &remoteIdent->guid);
++
+     if (validate_handshake_token(handshake_message_in, HS_TOKEN_REQ, handshake,
+                                  &(impl->trustedCAList), NULL, NULL, impl,
+                                  ex) != DDS_SECURITY_VALIDATION_OK) {
+@@ -3076,6 +3087,8 @@ begin_handshake_reply(dds_security_authentication *instance,
+ 
+     DBG_HANDSHAKE("Leaving begin_handshake_reply with handle: 0x%lx\n",
+                   (unsigned long)*handshake_handle);
++    /* T4: Reply 완성 */
++    pqm_mark("T4", (int64_t)*handshake_handle, &localIdent->adjustedGUID, &remoteIdent->guid);
+     return DDS_SECURITY_VALIDATION_PENDING_HANDSHAKE_MESSAGE;
+ 
+ err_signature:
+@@ -3237,6 +3250,8 @@ process_handshake(dds_security_authentication *instance,
+                   const DDS_Security_HandshakeMessageToken *handshake_message_in,
+                   const DDS_Security_HandshakeHandle handshake_handle,
+                   DDS_Security_SecurityException *ex) {
++    pqm_stamp pqm_in;
++    pqm_now(&pqm_in); /* T5(개시자: Reply 수신) 또는 T7(응답자: Final 수신) 시각 */
+     if (!instance || !handshake_handle || !handshake_message_out || !handshake_message_in) {
+         DBG_ERR("Invalid parameter provided\n");
+         DDS_Security_Exception_set(ex, DDS_AUTH_PLUGIN_CONTEXT, DDS_SECURITY_ERR_UNDEFINED_CODE,
+@@ -3285,6 +3300,9 @@ process_handshake(dds_security_authentication *instance,
+     relation = handshake->relation;
+     assert(relation);
+ 
++    pqm_record(handshake->created_in == CREATEDREQUEST ? "T5" : "T7", &pqm_in,
++               (int64_t)handshake_handle, &relation->localIdentity->adjustedGUID, &relation->remoteIdentity->guid);
++
+     DBG_TRACE("Handshake found (created_in: %s)\n",
+               handshake->created_in == CREATEDREQUEST ? "REQUEST" : "REPLY");
+ 
+@@ -3602,6 +3620,10 @@ process_handshake(dds_security_authentication *instance,
+     DDS_Security_BinaryProperty_free(dh2_gen);
+ #endif
+ 
++    /* T6(개시자: Final 완성) 또는 T8(응답자: 처리 완료) */
++    pqm_mark(handshake->created_in == CREATEDREQUEST ? "T6" : "T8", (int64_t)handshake_handle,
++             &relation->localIdentity->adjustedGUID, &relation->remoteIdentity->guid);
++
+     // TIME MEASUREMENT:
+ #ifdef MEASURE_HANDSHAKE_TIME
+     if (handshake->created_in == CREATEDREPLY) {
+@@ -4110,6 +4132,7 @@ int32_t init_authentication(const char *argument, void **context, struct ddsi_do
+     }
+ #endif
+ 
++    pqm_init(); /* 측정용 추가 */
+     *context = authentication;
+     DBG_INFO("init_authentication completed, returning success\n");
+     return 0;
+@@ -4117,6 +4140,7 @@ int32_t init_authentication(const char *argument, void **context, struct ddsi_do
+ 
+ int32_t finalize_authentication(void *instance) {
+     DBG_INFO("Entering finalize_authentication\n");
++    pqm_flush(); /* 측정용 추가: 기록을 파일로 쓴다 */
+     dds_security_authentication_impl *authentication = (dds_security_authentication_impl *)instance;
+     if (authentication) {
+         ddsrt_mutex_lock(&authentication->lock);

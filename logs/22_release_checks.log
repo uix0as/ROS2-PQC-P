@@ -1,0 +1,161 @@
+R1 classical match | build=classical_ecdh_p256 | pub_exit=0 sub_exit=0 received=1 | expect=received=1 | err=[]
+--- R1 classical match subscriber
+[04:59:01.700] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:01.700] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: ecdh_p256
+[04:59:01.700] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 2
+[04:59:01.700] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: prime256v1
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+Verifying certificate with verify_flags: 0
+=== [Subscriber] Received : Message (1, Hello World)
+shm_unlink: No such file or directory
+--- R1 classical match publisher
+[04:59:03.206] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:03.206] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: ecdh_p256
+[04:59:03.206] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 2
+[04:59:03.206] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: prime256v1
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Writing : Message (1, Hello World)
+Shared memory deleted
+R2 pq match | build=pq_mlkem512 | pub_exit=0 sub_exit=0 received=1 | expect=received=1 | err=[]
+--- R2 pq match subscriber
+[04:59:03.617] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:03.618] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:59:03.618] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:59:03.618] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+Verifying certificate with verify_flags: 0
+=== [Subscriber] Received : Message (1, Hello World)
+shm_unlink: No such file or directory
+--- R2 pq match publisher
+[04:59:05.125] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:05.125] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:59:05.125] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:59:05.125] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Writing : Message (1, Hello World)
+Shared memory deleted
+R3 pq_verify match | build=pq_mlkem512_verify | pub_exit=0 sub_exit=0 received=1 | expect=received=1 | err=[]
+--- R3 pq_verify match subscriber
+[04:59:05.533] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:05.534] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:59:05.534] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:59:05.534] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+Verifying certificate with verify_flags: 0
+=== [Subscriber] Received : Message (1, Hello World)
+shm_unlink: No such file or directory
+--- R3 pq_verify match publisher
+[04:59:07.045] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:07.045] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:59:07.045] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:59:07.045] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Writing : Message (1, Hello World)
+Shared memory deleted
+R4 classical wrong CA | build=classical_ecdh_p256 | pub_exit=124 sub_exit=124 received=0 | expect=received=0 | err=[Certificate not valid: error: u]
+--- R4 classical wrong CA subscriber
+[04:59:07.443] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:07.443] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: ecdh_p256
+[04:59:07.443] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 2
+[04:59:07.443] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: prime256v1
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+1797483549.008873 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483549.008982 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483550.011584 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483550.011795 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483551.015409 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483551.015903 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483552.016546 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483552.016684 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483553.018082 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483553.018584 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483554.021796 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483554.022019 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483555.024574 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483555.024812 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483556.025732 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483556.026018 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+--- R4 classical wrong CA publisher
+[04:59:08.959] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:08.959] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: ecdh_p256
+[04:59:08.959] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 2
+[04:59:08.959] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: prime256v1
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+R5 pq wrong CA | build=pq_mlkem512 | pub_exit=0 sub_exit=0 received=1 | expect=received=1(원본은 검증 안 함) | err=[]
+--- R5 pq wrong CA subscriber
+[04:59:17.465] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:17.465] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:59:17.465] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:59:17.465] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+Verifying certificate with verify_flags: 0
+=== [Subscriber] Received : Message (1, Hello World)
+shm_unlink: No such file or directory
+--- R5 pq wrong CA publisher
+[04:59:18.975] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:18.975] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:59:18.975] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:59:18.975] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Writing : Message (1, Hello World)
+Shared memory deleted
+R6 pq_verify wrong CA | build=pq_mlkem512_verify | pub_exit=124 sub_exit=124 received=0 | expect=received=0 | err=[Certificate not valid: error: u]
+--- R6 pq_verify wrong CA subscriber
+[04:59:19.394] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:19.394] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:59:19.394] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:59:19.394] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+--- R6 pq_verify wrong CA publisher
+[04:59:20.900] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:59:20.900] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:59:20.900] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:59:20.900] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+1797483560.924812 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483560.924948 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483561.930686 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483561.936241 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483562.931648 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483562.931935 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483563.932248 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483563.933194 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483564.935990 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483564.936238 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483565.938112 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483565.938352 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483566.940384 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483566.941057 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483567.943377 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797483567.943875 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+/opt/builds_release/pq_mlkem512_verify/lib/libdds_pqsec.so.1.0
+/opt/oqs_openssl3/.local/lib/libcrypto.so.3
+/opt/oqs_openssl3/.local/lib/liboqs.so.0.13.0
+/opt/oqs_openssl3/.local/lib/libssl.so.3
+/opt/oqs_openssl3/.local/lib/ossl-modules/legacy.so
+/opt/oqs_openssl3/.local/lib/ossl-modules/oqsprovider.so
+/opt/release/cyclonedds_install/lib/libdds_security_ac.so
+/opt/release/cyclonedds_install/lib/libdds_security_crypto.so
+/opt/release/cyclonedds_install/lib/libddsc.so.0.10.5

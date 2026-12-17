@@ -1,0 +1,10 @@
+[05:04:40.895] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[05:04:40.895] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: ecdh_p256
+[05:04:40.895] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 2
+[05:04:40.895] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: prime256v1
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+Verifying certificate with verify_flags: 0
+=== [Subscriber] Received : Message (1, Hello World)
+Shared memory deleted

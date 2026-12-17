@@ -1,0 +1,10 @@
+암호 연산 단독 벤치마크 실행 정보
+실행일: 2026-12-17 (컨테이너 pqc-v010, ubuntu 24.04 aarch64, Mac의 Docker)
+빌드: gcc -O2 -Wall -Wextra -Wno-deprecated-declarations -o crypto_bench crypto_bench.c -I$P/include -L$P/lib -lcrypto  (P=/opt/oqs_openssl3/.local)
+준비: crypto_bench --gen pq|classical /opt/pqsec-dds/certs /opt/out/bench_fx
+실행: run_crypto_bench.py --reps 40 --out /opt/out/bench40  (pre-ms 300, iters 100, seed 20261217)
+결과: 40회차 x 12구성 = 480회 실행, 실패 0
+OpenSSL: OpenSSL 3.5.0 8 Apr 2025 (Library: OpenSSL 3.5.0 8 Apr 2025)
+gcc: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+crypto_bench.c sha256: 477ead27467cdc1d
+로컬 crypto_bench.c sha256: 477ead27467cdc1d

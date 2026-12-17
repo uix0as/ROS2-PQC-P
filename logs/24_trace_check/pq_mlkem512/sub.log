@@ -1,0 +1,10 @@
+[05:04:42.807] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[05:04:42.807] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[05:04:42.807] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[05:04:42.807] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+Verifying certificate with verify_flags: 0
+=== [Subscriber] Received : Message (1, Hello World)
+shm_unlink: No such file or directory

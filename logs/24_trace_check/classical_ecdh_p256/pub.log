@@ -1,0 +1,9 @@
+[05:04:42.399] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[05:04:42.399] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: ecdh_p256
+[05:04:42.399] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 2
+[05:04:42.399] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: prime256v1
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Writing : Message (1, Hello World)
+shm_unlink: No such file or directory
