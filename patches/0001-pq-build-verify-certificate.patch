@@ -1,0 +1,20 @@
+diff --git a/src/auth_utils.c b/src/auth_utils.c
+index f964c9d..ac3a34b 100644
+--- a/src/auth_utils.c
++++ b/src/auth_utils.c
+@@ -742,7 +742,6 @@ DDS_Security_ValidationResult_t verify_certificate(X509 *identityCert, X509 *ide
+         return DDS_SECURITY_VALIDATION_FAILED;
+     }
+ 
+-#ifndef PQ_CRYPTO
+     X509_STORE_CTX_set_flags(ctx, verify_flags);
+     DBG_TRACE("Set X509_STORE_CTX flags\n");
+ 
+@@ -760,7 +759,6 @@ DDS_Security_ValidationResult_t verify_certificate(X509 *identityCert, X509 *ide
+         return DDS_SECURITY_VALIDATION_FAILED;
+     }
+     DBG_TRACE("Certificate verified successfully\n");
+-#endif
+ 
+     X509_STORE_CTX_free(ctx);
+     X509_STORE_free(store);

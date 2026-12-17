@@ -1,0 +1,29 @@
+[04:01:45.721] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:01:45.722] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: ecdh_p256
+[04:01:45.722] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 2
+[04:01:45.722] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: prime256v1
+[04:01:45.722] INFO  PQ-DDS pq_debug_init(): PQ-DDS debug initialized (level: INFO)
+[04:01:45.722] INFO  PQ-DDS init_authentication(): PQ debug initialized
+[04:01:45.723] INFO  PQ-DDS init_authentication(): init_authentication completed, returning success
+[04:01:45.728] INFO  PQ-DDS local_identity_info_new(): Classical mode: Using EC_PRIME256V1 for key exchange
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+[04:01:45.742] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff88001a60, replier=0xaaaacd9462a0)
+[04:01:45.742] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff88002380)
+[04:01:45.743] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:01:45.743] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Handshake request token validated (handle=0xffff88002380)
+[04:01:45.743] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Leaving begin_handshake_reply with handle: 0xffff88002380
+[04:01:45.745] INFO  PQ-DDS process_handshake(): HANDSHAKE: Processing handshake (handle: 0xffff88002380)
+[04:01:45.746] INFO  PQ-DDS process_handshake(): HANDSHAKE: Processing FINAL token (REPLY creator)
+[04:01:45.746] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:01:45.746] INFO  PQ-DDS process_handshake(): Shared secret generated successfully (32 bytes)
+[04:01:45.746] INFO  PQ-DDS process_handshake(): HANDSHAKE: 
+--------------------------------------------------
+Handshake processing completed successfully
+--------------------------------------------------
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Writing : Message (1, Hello World)
+[04:01:46.095] INFO  PQ-DDS finalize_authentication(): Entering finalize_authentication
+[04:01:46.096] INFO  PQ-DDS finalize_authentication(): Freed authentication instance
+[04:01:46.097] INFO  PQ-DDS finalize_authentication(): finalize_authentication completed
+Shared memory deleted

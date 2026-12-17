@@ -1,0 +1,37 @@
+[04:00:40.230] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:00:40.230] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:00:40.230] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:00:40.231] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+[04:00:40.231] INFO  PQ-DDS pq_debug_init(): PQ-DDS debug initialized (level: INFO)
+[04:00:40.231] INFO  PQ-DDS init_authentication(): PQ debug initialized
+[04:00:40.231] INFO  PQ-DDS load_oqs_provider_to_context(): Loading provider 'oqsprovider'
+[04:00:40.233] INFO  PQ-DDS load_oqs_provider_to_context(): Provider 'oqsprovider' loaded successfully
+[04:00:40.233] INFO  PQ-DDS init_authentication(): OQS provider initialized for authentication instance
+[04:00:40.233] INFO  PQ-DDS init_authentication(): init_authentication completed, returning success
+[04:00:40.237] INFO  PQ-DDS local_identity_info_new(): PQ_CRYPTO: Using mldsa44 for signatures, mlkem512 for key exchange
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+[04:00:42.272] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff78001a60, replier=0xaaaaf7706190)
+[04:00:42.273] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff78002380)
+[04:00:42.273] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:00:42.274] INFO  PQ-DDS pq_oct_to_public_key_kem(): Using KEM algorithm: mlkem512 (kind: 3)
+[04:00:42.274] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Handshake request token validated (handle=0xffff78002380)
+[04:00:42.274] INFO  PQ-DDS pq_oct_to_public_key_kem(): Using KEM algorithm: mlkem512 (kind: 3)
+[04:00:42.278] INFO  PQ-DDS create_validate_pq_signature(): ML-DSA operation successful
+[04:00:42.278] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Leaving begin_handshake_reply with handle: 0xffff78002380
+[04:00:42.283] INFO  PQ-DDS process_handshake(): HANDSHAKE: Processing handshake (handle: 0xffff78002380)
+[04:00:42.283] INFO  PQ-DDS process_handshake(): HANDSHAKE: Processing FINAL token (REPLY creator)
+[04:00:42.283] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:00:42.284] INFO  PQ-DDS create_validate_pq_signature(): ML-DSA operation successful
+[04:00:42.284] INFO  PQ-DDS process_handshake(): Shared secret generated successfully (32 bytes)
+[04:00:42.284] INFO  PQ-DDS process_handshake(): HANDSHAKE: 
+--------------------------------------------------
+Handshake processing completed successfully
+--------------------------------------------------
+Verifying certificate with verify_flags: 0
+=== [Subscriber] Received : Message (1, Hello World)
+[04:00:42.674] INFO  PQ-DDS finalize_authentication(): Entering finalize_authentication
+shm_unlink: No such file or directory
+[04:00:42.675] INFO  PQ-DDS finalize_authentication(): Freed authentication instance
+[04:00:42.676] INFO  PQ-DDS finalize_authentication(): finalize_authentication completed

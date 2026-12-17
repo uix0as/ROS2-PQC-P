@@ -1,0 +1,193 @@
+[04:09:07.314] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:09:07.314] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:09:07.314] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:09:07.314] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+[04:09:07.315] INFO  PQ-DDS pq_debug_init(): PQ-DDS debug initialized (level: INFO)
+[04:09:07.315] INFO  PQ-DDS init_authentication(): PQ debug initialized
+[04:09:07.315] INFO  PQ-DDS load_oqs_provider_to_context(): Loading provider 'oqsprovider'
+[04:09:07.317] INFO  PQ-DDS load_oqs_provider_to_context(): Provider 'oqsprovider' loaded successfully
+[04:09:07.317] INFO  PQ-DDS init_authentication(): OQS provider initialized for authentication instance
+[04:09:07.317] INFO  PQ-DDS init_authentication(): init_authentication completed, returning success
+[04:09:07.322] INFO  PQ-DDS local_identity_info_new(): PQ_CRYPTO: Using mldsa44 for signatures, mlkem512 for key exchange
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+[04:09:07.338] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:07.338] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c002380)
+[04:09:07.338] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:07.339] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:07.339] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:07.339] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:07.340] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:07.340] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480547.340278 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:07.340] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:07.340] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c0173d0)
+[04:09:07.340] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:07.340] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:07.341] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:07.341] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:07.341] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:07.341] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480547.341668 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:08.340] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:08.341] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c0069f0)
+[04:09:08.341] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:08.342] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:08.342] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:08.342] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:08.343] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:08.343] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480548.343903 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:08.344] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:08.344] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c008b10)
+[04:09:08.344] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:08.344] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:08.345] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:08.345] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:08.345] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:08.345] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480548.345902 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:09.342] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:09.343] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c004770)
+[04:09:09.344] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:09.345] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:09.346] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:09.346] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:09.346] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:09.346] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480549.346716 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:09.346] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:09.346] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c0063b0)
+[04:09:09.347] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:09.347] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:09.347] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:09.348] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:09.348] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:09.348] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480549.348824 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:10.345] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:10.346] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c004d10)
+[04:09:10.347] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:10.347] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:10.347] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:10.347] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:10.348] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:10.348] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480550.348591 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:10.348] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:10.348] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c00ea90)
+[04:09:10.349] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:10.349] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:10.349] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:10.349] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:10.350] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:10.350] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480550.350488 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:11.350] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:11.350] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c008ff0)
+[04:09:11.351] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:11.352] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:11.352] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:11.352] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:11.353] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:11.353] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480551.353792 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:11.354] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:11.354] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c0066f0)
+[04:09:11.355] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:11.355] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:11.355] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:11.356] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:11.356] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:11.356] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480551.356694 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:12.355] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:12.356] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c004820)
+[04:09:12.356] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:12.357] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:12.358] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:12.358] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:12.358] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:12.358] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480552.359092 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:12.359] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:12.360] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c004eb0)
+[04:09:12.360] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:12.365] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:12.365] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:12.366] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:12.366] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:12.366] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480552.366654 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:13.357] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:13.358] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c008bc0)
+[04:09:13.358] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:13.359] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:13.359] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:13.359] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:13.359] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:13.360] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480553.360297 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:13.360] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:13.363] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c008760)
+[04:09:13.364] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:13.364] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:13.365] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:13.365] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:13.365] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:13.365] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480553.365848 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:14.363] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:14.363] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c008280)
+[04:09:14.363] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:14.364] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:14.364] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:14.364] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:14.364] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:14.365] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480554.365260 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:14.365] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:14.365] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c008330)
+[04:09:14.365] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:14.365] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:14.366] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:14.366] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:14.366] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:14.366] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480554.366767 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:15.363] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:15.364] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c00ee20)
+[04:09:15.364] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:15.364] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:15.365] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:15.365] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:15.366] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:15.366] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480555.366927 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:15.367] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:15.367] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c015e20)
+[04:09:15.367] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:15.368] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:15.368] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:15.368] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:15.368] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:15.368] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480555.368971 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:16.367] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:16.368] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c016370)
+[04:09:16.368] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:16.369] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:16.369] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:16.370] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:16.372] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:16.373] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480556.373415 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+[04:09:16.373] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: begin_handshake_reply called (initiator=0xffff9c001a60, replier=0xaaaae9526940)
+[04:09:16.374] INFO  PQ-DDS begin_handshake_reply(): HANDSHAKE: Created new handshake for REPLY (handle=0xffff9c00aa00)
+[04:09:16.374] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:09:16.375] ERROR PQ-DDS verify_certificate(): Certificate verification failed: unable to get local issuer certificate
+[04:09:16.375] ERROR PQ-DDS load_X509_certificate_from_binprop(): Certificate verification failed
+[04:09:16.375] ERROR PQ-DDS validate_handshake_token_impl(): Failed to load identity certificate from C_ID
+[04:09:16.375] ERROR PQ-DDS validate_handshake_token(): validate_handshake_token_impl failed with code 1
+[04:09:16.376] ERROR PQ-DDS begin_handshake_reply(): Handshake token validation failed in begin_handshake_reply
+1797480556.376324 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)

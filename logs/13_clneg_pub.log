@@ -1,0 +1,13 @@
+[04:01:48.131] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:01:48.132] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: ecdh_p256
+[04:01:48.132] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 2
+[04:01:48.132] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: prime256v1
+[04:01:48.132] INFO  PQ-DDS pq_debug_init(): PQ-DDS debug initialized (level: INFO)
+[04:01:48.132] INFO  PQ-DDS init_authentication(): PQ debug initialized
+[04:01:48.133] INFO  PQ-DDS init_authentication(): init_authentication completed, returning success
+[04:01:48.189] INFO  PQ-DDS local_identity_info_new(): Classical mode: Using EC_PRIME256V1 for key exchange
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+[04:01:48.202] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: begin_handshake_request called (initiator=0xaaaaeb048770, replier=0xffff68001a60)
+[04:01:48.203] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: Created and added handshake to hash table - handle: 0xffff68002380 (REQUEST)
+[04:01:48.203] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: Leaving begin_handshake_request with handle: 0xffff68002380

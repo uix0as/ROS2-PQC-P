@@ -1,0 +1,7 @@
+/opt/oqs_openssl3/.local/lib/libcrypto.so.3
+/opt/oqs_openssl3/.local/lib/liboqs.so.0.13.0
+/opt/oqs_openssl3/.local/lib/libssl.so.3
+/opt/oqs_openssl3/.local/lib/ossl-modules/oqsprovider.so
+/opt/pqsec-dds/cyclonedds_install/lib/libdds_security_ac.so
+/opt/pqsec-dds/cyclonedds_install/lib/libdds_security_crypto.so
+/opt/pqsec-dds/src/build/lib/libdds_pqsec.so.1.0

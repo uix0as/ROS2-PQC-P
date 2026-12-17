@@ -1,0 +1,29 @@
+[04:01:43.702] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:01:43.703] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: ecdh_p256
+[04:01:43.703] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 2
+[04:01:43.703] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: prime256v1
+[04:01:43.703] INFO  PQ-DDS pq_debug_init(): PQ-DDS debug initialized (level: INFO)
+[04:01:43.703] INFO  PQ-DDS init_authentication(): PQ debug initialized
+[04:01:43.703] INFO  PQ-DDS init_authentication(): init_authentication completed, returning success
+[04:01:43.709] INFO  PQ-DDS local_identity_info_new(): Classical mode: Using EC_PRIME256V1 for key exchange
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+[04:01:45.742] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: begin_handshake_request called (initiator=0xaaaafa7322a0, replier=0xffff8c001a60)
+[04:01:45.742] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: Created and added handshake to hash table - handle: 0xffff8c002380 (REQUEST)
+[04:01:45.742] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: Leaving begin_handshake_request with handle: 0xffff8c002380
+[04:01:45.744] INFO  PQ-DDS process_handshake(): HANDSHAKE: Processing handshake (handle: 0xffff8c002380)
+[04:01:45.744] INFO  PQ-DDS process_handshake(): HANDSHAKE: Processing REPLY token (REQUEST creator)
+[04:01:45.744] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:01:45.744] INFO  PQ-DDS process_handshake(): HANDSHAKE: Key exchange completed, creating FINAL token
+[04:01:45.745] INFO  PQ-DDS process_handshake(): Shared secret generated successfully (32 bytes)
+[04:01:45.745] INFO  PQ-DDS process_handshake(): HANDSHAKE: 
+--------------------------------------------------
+Handshake processing completed successfully
+--------------------------------------------------
+Verifying certificate with verify_flags: 0
+=== [Subscriber] Received : Message (1, Hello World)
+[04:01:46.102] INFO  PQ-DDS finalize_authentication(): Entering finalize_authentication
+shm_unlink: No such file or directory
+[04:01:46.103] INFO  PQ-DDS finalize_authentication(): Freed authentication instance
+[04:01:46.103] INFO  PQ-DDS finalize_authentication(): finalize_authentication completed

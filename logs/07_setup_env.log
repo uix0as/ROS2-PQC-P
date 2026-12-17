@@ -1,0 +1,15 @@
+=== Setting up PQSec DDS Environment ===
+1. Setting up OQS environment...
+OQS environment configured for: /opt/oqs_openssl3
+Provider: oqsprovider
+✓ OQS provider loaded successfully
+
+2. Setting up DDS environment...
+⚠ Warning: DDS setup script not found, setting up with defaults...
+✓ CycloneDDS (local): ./cyclonedds_install/lib
+✓ Plugin library: ./src/build/lib
+
+=== Environment Setup Complete ===
+You can now run your DDS applications:
+  ./cyclonedds_install/bin/HelloworldPublisher
+  ./cyclonedds_install/bin/HelloworldSubscriber

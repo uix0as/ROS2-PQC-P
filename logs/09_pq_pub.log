@@ -1,0 +1,34 @@
+[04:00:38.791] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:00:38.791] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:00:38.792] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:00:38.792] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+[04:00:38.792] INFO  PQ-DDS pq_debug_init(): PQ-DDS debug initialized (level: INFO)
+[04:00:38.792] INFO  PQ-DDS init_authentication(): PQ debug initialized
+[04:00:38.792] INFO  PQ-DDS load_oqs_provider_to_context(): Loading provider 'oqsprovider'
+[04:00:38.795] INFO  PQ-DDS load_oqs_provider_to_context(): Provider 'oqsprovider' loaded successfully
+[04:00:38.795] INFO  PQ-DDS init_authentication(): OQS provider initialized for authentication instance
+[04:00:38.795] INFO  PQ-DDS init_authentication(): init_authentication completed, returning success
+[04:00:38.799] INFO  PQ-DDS local_identity_info_new(): PQ_CRYPTO: Using mldsa44 for signatures, mlkem512 for key exchange
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+[04:00:38.812] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: begin_handshake_request called (initiator=0xaaab23c5e190, replier=0xffff7c001a60)
+[04:00:38.813] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: Created and added handshake to hash table - handle: 0xffff7c002410 (REQUEST)
+[04:00:38.813] INFO  PQ-DDS generate_pq_kem_keys(): Using KEM algorithm: mlkem512 (kind: 3)
+[04:00:38.815] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: Leaving begin_handshake_request with handle: 0xffff7c002410
+[04:00:38.822] INFO  PQ-DDS process_handshake(): HANDSHAKE: Processing handshake (handle: 0xffff7c002410)
+[04:00:38.822] INFO  PQ-DDS process_handshake(): HANDSHAKE: Processing REPLY token (REQUEST creator)
+[04:00:38.822] INFO  PQ-DDS validate_handshake_token_impl(): validate_handshake_token_impl() called
+[04:00:38.827] INFO  PQ-DDS create_validate_pq_signature(): ML-DSA operation successful
+[04:00:38.827] INFO  PQ-DDS process_handshake(): HANDSHAKE: Key exchange completed, creating FINAL token
+[04:00:38.830] INFO  PQ-DDS create_validate_pq_signature(): ML-DSA operation successful
+[04:00:38.830] INFO  PQ-DDS process_handshake(): Shared secret generated successfully (32 bytes)
+[04:00:38.830] INFO  PQ-DDS process_handshake(): HANDSHAKE: 
+--------------------------------------------------
+Handshake processing completed successfully
+--------------------------------------------------
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Writing : Message (1, Hello World)
+[04:00:39.200] INFO  PQ-DDS finalize_authentication(): Entering finalize_authentication
+[04:00:39.201] INFO  PQ-DDS finalize_authentication(): Freed authentication instance
+[04:00:39.202] INFO  PQ-DDS finalize_authentication(): finalize_authentication completed
+Shared memory deleted

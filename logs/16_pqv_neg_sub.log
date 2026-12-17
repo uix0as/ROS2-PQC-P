@@ -1,0 +1,18 @@
+[04:09:05.293] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[04:09:05.294] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[04:09:05.294] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[04:09:05.294] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+[04:09:05.294] INFO  PQ-DDS pq_debug_init(): PQ-DDS debug initialized (level: INFO)
+[04:09:05.294] INFO  PQ-DDS init_authentication(): PQ debug initialized
+[04:09:05.294] INFO  PQ-DDS load_oqs_provider_to_context(): Loading provider 'oqsprovider'
+[04:09:05.296] INFO  PQ-DDS load_oqs_provider_to_context(): Provider 'oqsprovider' loaded successfully
+[04:09:05.296] INFO  PQ-DDS init_authentication(): OQS provider initialized for authentication instance
+[04:09:05.296] INFO  PQ-DDS init_authentication(): init_authentication completed, returning success
+[04:09:05.301] INFO  PQ-DDS local_identity_info_new(): PQ_CRYPTO: Using mldsa44 for signatures, mlkem512 for key exchange
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+[04:09:07.336] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: begin_handshake_request called (initiator=0xaaaae507cc90, replier=0xffff70001a90)
+[04:09:07.336] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: Created and added handshake to hash table - handle: 0xffff70001ea0 (REQUEST)
+[04:09:07.336] INFO  PQ-DDS generate_pq_kem_keys(): Using KEM algorithm: mlkem512 (kind: 3)
+[04:09:07.337] INFO  PQ-DDS begin_handshake_request(): HANDSHAKE: Leaving begin_handshake_request with handle: 0xffff70001ea0

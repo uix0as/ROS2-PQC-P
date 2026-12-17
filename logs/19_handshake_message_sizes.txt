@@ -1,0 +1,153 @@
+
+===== logs/pcap/classical_ecdh_p256.pcap
+  [A] DDS:Auth:PKI-DH:1.0+AuthReq
+        sample=232 B, RTPS 조각=1개, 전송 횟수=1, 항목 합=32 B
+          future_challenge          32 B
+  [B] DDS:Auth:PKI-DH:1.0+AuthReq
+        sample=232 B, RTPS 조각=1개, 전송 횟수=1, 항목 합=32 B
+          future_challenge          32 B
+  [A] DDS:Auth:PKI-DH:1.0+Req
+        sample=2104 B, RTPS 조각=2개, 전송 횟수=1, 항목 합=1788 B
+          c.id                    1184 B
+          c.perm                     1 B
+          c.pdata                  440 B
+          c.dsign_algo              13 B
+          c.kagree_algo             21 B
+          hash_c1                   32 B
+          dh1                       65 B
+          challenge1                32 B
+  [B] DDS:Auth:PKI-DH:1.0+Reply
+        sample=2200 B, RTPS 조각=2개, 전송 횟수=1, 항목 합=1855 B
+          c.id                    1184 B
+          c.perm                     1 B
+          c.pdata                  436 B
+          c.dsign_algo              13 B
+          c.kagree_algo             21 B
+          dh2                       65 B
+          challenge1                32 B
+          challenge2                32 B
+          signature                 71 B
+  [A] DDS:Auth:PKI-DH:1.0+Final
+        sample=616 B, RTPS 조각=1개, 전송 횟수=1, 항목 합=329 B
+          challenge1                32 B
+          challenge2                32 B
+          dh1                       65 B
+          dh2                       65 B
+          hash_c2                   32 B
+          hash_c1                   32 B
+          signature                 71 B
+  [A] DDS:Auth:PKI-DH:1.0+Final
+        sample=616 B, RTPS 조각=1개, 전송 횟수=1, 항목 합=329 B
+          challenge1                32 B
+          challenge2                32 B
+          dh1                       65 B
+          dh2                       65 B
+          hash_c2                   32 B
+          hash_c1                   32 B
+          signature                 71 B
+  UDP 전송 합계(재전송·RTPS 헤더 포함): 6548 B, 데이터그램 5개, IP 분할 없음
+
+===== logs/pcap/pq_mlkem512.pcap
+  [A] DDS:Auth:PKI-DH:1.0+AuthReq
+        sample=232 B, RTPS 조각=1개, 전송 횟수=1, 항목 합=32 B
+          future_challenge          32 B
+  [B] DDS:Auth:PKI-DH:1.0+AuthReq
+        sample=232 B, RTPS 조각=1개, 전송 횟수=1, 항목 합=32 B
+          future_challenge          32 B
+  [B] DDS:Auth:PKI-DH:1.0+Req
+        sample=7700 B, RTPS 조각=6개, 전송 횟수=1, 항목 합=7380 B
+          c.id                    6055 B
+          c.perm                     1 B
+          c.pdata                  440 B
+          c.dsign_algo              11 B
+          c.kagree_algo              9 B
+          hash_c1                   32 B
+          kem_public               800 B
+          challenge1                32 B
+  [A] DDS:Auth:PKI-DH:1.0+Reply
+        sample=13476 B, RTPS 조각=11개, 전송 횟수=1, 항목 합=13048 B
+          c.id                    6055 B
+          c.perm                     1 B
+          c.pdata                  436 B
+          c.dsign_algo              11 B
+          c.kagree_algo              9 B
+          kem_ciphertext           768 B
+          kem_public               800 B
+          challenge1                32 B
+          challenge2                32 B
+          hash_c2                   32 B
+          hash_c1                   32 B
+          signature               2420 B
+          kem_signature           2420 B   <-- 'signature'와 내용이 완전히 같음 (중복)
+  [B] DDS:Auth:PKI-DH:1.0+Final
+        sample=6860 B, RTPS 조각=6개, 전송 횟수=1, 항목 합=6536 B
+          challenge1                32 B
+          challenge2                32 B
+          hash_c2                   32 B
+          hash_c1                   32 B
+          kem_public               800 B
+          kem_ciphertext           768 B
+          signature               2420 B
+          kem_signature           2420 B   <-- 'signature'와 내용이 완전히 같음 (중복)
+  [B] DDS:Auth:PKI-DH:1.0+Final
+        sample=6860 B, RTPS 조각=6개, 전송 횟수=1, 항목 합=6536 B
+          challenge1                32 B
+          challenge2                32 B
+          hash_c2                   32 B
+          hash_c1                   32 B
+          kem_public               800 B
+          kem_ciphertext           768 B
+          signature               2420 B
+          kem_signature           2420 B   <-- 'signature'와 내용이 완전히 같음 (중복)
+  UDP 전송 합계(재전송·RTPS 헤더 포함): 37440 B, 데이터그램 6개, IP 분할 없음
+
+===== logs/pcap/pq_mlkem512_verify.pcap
+  [A] DDS:Auth:PKI-DH:1.0+AuthReq
+        sample=232 B, RTPS 조각=1개, 전송 횟수=1, 항목 합=32 B
+          future_challenge          32 B
+  [A] DDS:Auth:PKI-DH:1.0+Req
+        sample=7700 B, RTPS 조각=6개, 전송 횟수=1, 항목 합=7380 B
+          c.id                    6055 B
+          c.perm                     1 B
+          c.pdata                  440 B
+          c.dsign_algo              11 B
+          c.kagree_algo              9 B
+          hash_c1                   32 B
+          kem_public               800 B
+          challenge1                32 B
+  [B] DDS:Auth:PKI-DH:1.0+Reply
+        sample=13476 B, RTPS 조각=11개, 전송 횟수=1, 항목 합=13048 B
+          c.id                    6055 B
+          c.perm                     1 B
+          c.pdata                  436 B
+          c.dsign_algo              11 B
+          c.kagree_algo              9 B
+          kem_ciphertext           768 B
+          kem_public               800 B
+          challenge1                32 B
+          challenge2                32 B
+          hash_c2                   32 B
+          hash_c1                   32 B
+          signature               2420 B
+          kem_signature           2420 B   <-- 'signature'와 내용이 완전히 같음 (중복)
+  [A] DDS:Auth:PKI-DH:1.0+Final
+        sample=6860 B, RTPS 조각=6개, 전송 횟수=1, 항목 합=6536 B
+          challenge1                32 B
+          challenge2                32 B
+          hash_c2                   32 B
+          hash_c1                   32 B
+          kem_public               800 B
+          kem_ciphertext           768 B
+          signature               2420 B
+          kem_signature           2420 B   <-- 'signature'와 내용이 완전히 같음 (중복)
+  [A] DDS:Auth:PKI-DH:1.0+Final
+        sample=6860 B, RTPS 조각=6개, 전송 횟수=1, 항목 합=6536 B
+          challenge1                32 B
+          challenge2                32 B
+          hash_c2                   32 B
+          hash_c1                   32 B
+          kem_public               800 B
+          kem_ciphertext           768 B
+          signature               2420 B
+          kem_signature           2420 B   <-- 'signature'와 내용이 완전히 같음 (중복)
+  UDP 전송 합계(재전송·RTPS 헤더 포함): 37100 B, 데이터그램 4개, IP 분할 없음
