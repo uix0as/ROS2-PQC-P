@@ -1,0 +1,45 @@
+{
+  "started": "2026-12-17T14:47:02+00:00",
+  "settings": {
+    "rounds": 30,
+    "out": "/opt/out/multi30",
+    "conditions": "classical,pq,pq_verify",
+    "n": "2,4,8,16",
+    "seed": 20261217,
+    "hold": 2.0,
+    "lead": 0.5,
+    "timeout": 10.0,
+    "gap": 0.5,
+    "participant": "/opt/tools/pqm_participant",
+    "pqsec": "/opt/pqsec-dds",
+    "cyclone": "/opt/release/cyclonedds_install",
+    "builds": "/opt/builds_release_pqm",
+    "note": "H-b main: N=2,4,8,16 x 3 conditions x 30 rounds, Mac Docker, host ~93% idle at start"
+  },
+  "machine": {
+    "arch": "aarch64",
+    "kernel": "6.12.76-linuxkit",
+    "cpus": 8,
+    "os": [
+      "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"",
+      "NAME=\"Ubuntu\""
+    ],
+    "mem_total": "MemTotal:        8024748 kB",
+    "model": "",
+    "cpu_governor": "",
+    "cpu_freq_min_khz": "",
+    "cpu_freq_max_khz": "",
+    "temp_c_start": "",
+    "throttled_start": "",
+    "loadavg_start": "0.85 0.46 0.27 2/258 62046",
+    "loadavg_end": "0.57 1.27 1.18 1/258 86347"
+  },
+  "pqsec_commit": "7a326187ac1aa33f73c8829f79b4db3d44bdb003",
+  "plugin_sha256": {
+    "classical": "0dea1f62898ae4e3d70bc3a653fe8f5320e9100b9b18cd439b097d15dc537fed",
+    "pq": "25a601a70200455af510511b53b21110976d62fb1f0869e84db17b663101f3e7",
+    "pq_verify": "368884dbfd8264b6431cada0306f425eb61d9900dcc557fed71f3b341690ed39"
+  },
+  "participant_sha256": "fae22e17f8636bdd5bab32eba176b204ac336fc7a9e086ba6b8119f336e2fdfa",
+  "finished": "2026-12-17T15:09:23+00:00"
+}

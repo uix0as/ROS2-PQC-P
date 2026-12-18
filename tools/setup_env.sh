@@ -8,7 +8,7 @@
 #   4. 시험용 인증서 만들기 (원본 스크립트 그대로)
 #   5. CycloneDDS 0.10.5 배포용(Release) 빌드 (원본 스크립트 그대로)
 #   6. 플러그인 세 벌을 배포용 + 단계 시각 계측으로 빌드
-#   7. 암호 연산 벤치마크 프로그램 빌드
+#   7. 암호 연산 벤치마크 프로그램과 참여자 수 실험용 프로그램 빌드
 #   8. 플러그인 내장 측정이 쓰는 파일 준비
 #
 # 원본에서 벗어나는 지점 (전부 연구 노트에 근거가 있다)
@@ -182,6 +182,10 @@ step_bench() {
     gcc -O2 -Wall -Wextra -Wno-deprecated-declarations -o /opt/tools/crypto_bench /opt/tools/crypto_bench.c \
         -I"$p/include" -L"$p/lib" -lcrypto -Wl,-rpath,"$p/lib"
     ldd /opt/tools/crypto_bench | grep libcrypto
+    # 참여자 수 실험용 프로그램 (연구 노트 30절)
+    cp "$REPO/tools/pqm_participant.c" /opt/tools/
+    gcc -O2 -Wall -Wextra -o /opt/tools/pqm_participant /opt/tools/pqm_participant.c \
+        -I"$CYCLONE/include" -L"$CYCLONE/lib" -lddsc -Wl,-rpath,"$CYCLONE/lib"
     rm -rf /opt/out/bench_fx; mkdir -p /opt/out/bench_fx
     /opt/tools/crypto_bench --gen pq "$PQSEC/certs" /opt/out/bench_fx
     /opt/tools/crypto_bench --gen classical "$PQSEC/certs" /opt/out/bench_fx

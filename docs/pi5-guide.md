@@ -118,6 +118,14 @@ python3 tools/run_crypto_bench.py --reps 40 --out /opt/out/pi5_bench40
 python3 tools/summarize_bench.py /opt/out/pi5_bench40/bench.csv /opt/out/pi5_main200/runs.csv
 ```
 
+**5-4. 참여자 수 실험 (약 20분).** 참여자 2, 4, 8, 16개를 동시에 띄운다. Pi 5는 CPU가 4개라 8개부터는 CPU가 모자란 조건이다.
+```bash
+python3 tools/run_multi.py --rounds 30 --hold 2.0 --out /opt/out/pi5_multi30 --note "Pi 5 multi"
+```
+```bash
+python3 tools/summarize_multi.py /opt/out/pi5_multi30
+```
+
 실패한 실행이 나와도 지우거나 다시 돌려 덮어쓰지 않는다. `runs.csv`에 실패로 남는다.
 
 ## 6. 결과를 Mac으로 가져오기 (Mac)
@@ -125,7 +133,7 @@ python3 tools/summarize_bench.py /opt/out/pi5_bench40/bench.csv /opt/out/pi5_mai
 저장소 폴더에서 실행한다. `사용자이름`은 바꾼다.
 
 ```bash
-scp -r 사용자이름@pi5.local:/opt/out/pi5_check 사용자이름@pi5.local:/opt/out/pi5_pilot30 사용자이름@pi5.local:/opt/out/pi5_main200 사용자이름@pi5.local:/opt/out/pi5_bench40 logs/
+scp -r 사용자이름@pi5.local:/opt/out/pi5_check 사용자이름@pi5.local:/opt/out/pi5_pilot30 사용자이름@pi5.local:/opt/out/pi5_main200 사용자이름@pi5.local:/opt/out/pi5_bench40 사용자이름@pi5.local:/opt/out/pi5_multi30 logs/
 ```
 ```bash
 scp -r 사용자이름@pi5.local:ROS2-PQC-P/logs/pi5_setup logs/
