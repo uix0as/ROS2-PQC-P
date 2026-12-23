@@ -1,0 +1,43 @@
+{
+  "started": "2026-12-23T11:54:13+09:00",
+  "settings": {
+    "rounds": 1,
+    "out": "/opt/out/pi5_check/wrong_classical",
+    "conditions": "classical",
+    "seed": 20261217,
+    "pqsec": "/opt/pqsec-dds",
+    "cyclone": "/opt/release/cyclonedds_install",
+    "builds": "/opt/builds_release_pqm",
+    "start_delay": 1.5,
+    "timeout": 10.0,
+    "gap": 0.5,
+    "note": "check_env",
+    "pub_config": "/opt/out/pi5_check/wrong_ca_classical.xml"
+  },
+  "machine": {
+    "arch": "aarch64",
+    "kernel": "6.8.0-1064-raspi",
+    "cpus": 4,
+    "os": [
+      "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"",
+      "NAME=\"Ubuntu\""
+    ],
+    "mem_total": "MemTotal:        4079576 kB",
+    "model": "Raspberry Pi 5 Model B Rev 1.0",
+    "cpu_governor": "ondemand",
+    "cpu_freq_min_khz": "1500000",
+    "cpu_freq_max_khz": "2400000",
+    "temp_c_start": "46.3",
+    "throttled_start": "Can't open device file: /dev/vcio\nTry creating a device file with: sudo mknod /dev/vcio c 100 0",
+    "loadavg_start": "0.08 0.31 0.83 1/164 113084",
+    "loadavg_end": "0.05 0.28 0.81 2/163 113102",
+    "temp_c_end": "45.8",
+    "throttled_end": "Can't open device file: /dev/vcio\nTry creating a device file with: sudo mknod /dev/vcio c 100 0"
+  },
+  "pqsec_commit": "7a326187ac1aa33f73c8829f79b4db3d44bdb003",
+  "pqsec_source_modified": "",
+  "plugin_sha256": {
+    "classical": "0dea1f62898ae4e3d70bc3a653fe8f5320e9100b9b18cd439b097d15dc537fed"
+  },
+  "finished": "2026-12-23T11:54:35+09:00"
+}

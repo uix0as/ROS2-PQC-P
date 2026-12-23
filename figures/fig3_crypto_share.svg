@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 286" width="860" height="286" font-family="'Apple SD Gothic Neo','Pretendard','Noto Sans KR',sans-serif">
+<rect width="860" height="286" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="17" text-anchor="start" fill="#191919" font-weight="600">고전 대비 늘어난 계산 시간 가운데 순수 암호 연산의 몫</text>
+<rect x="24.0" y="48.0" width="12.0" height="12.0" fill="#257de0"/>
+<text x="42.0" y="58.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400">반복 호출 기준 순수 암호 연산의 증가</text>
+<rect x="304.7" y="48.0" width="12.0" height="12.0" fill="#f47230"/>
+<text x="322.7" y="58.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400">순수 연산으로 설명되지 않는 증가</text>
+<line x1="130.0" y1="86.0" x2="130.0" y2="200.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="130.0" y="218.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">0</text>
+<line x1="256.8" y1="86.0" x2="256.8" y2="200.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="256.8" y="218.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">1</text>
+<line x1="383.6" y1="86.0" x2="383.6" y2="200.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="383.6" y="218.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">2</text>
+<line x1="510.4" y1="86.0" x2="510.4" y2="200.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="510.4" y="218.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">3</text>
+<line x1="637.2" y1="86.0" x2="637.2" y2="200.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="637.2" y="218.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">4</text>
+<line x1="764.0" y1="86.0" x2="764.0" y2="200.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="764.0" y="218.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">5</text>
+<text x="447.0" y="240.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">고전 대비 계산 시간 증가 (ms)</text>
+<text x="118.0" y="115.0" font-size="14" text-anchor="end" fill="#191919" font-weight="400">PQC 원본</text>
+<rect x="130.0" y="98.0" width="89.3" height="24.0" fill="#257de0"/>
+<text x="174.6" y="114.5" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">0.72 (17%)</text>
+<path d="M221.3,98.0 H670.4 Q674.4,98.0 674.4,102.0 V118.0 Q674.4,122.0 670.4,122.0 H221.3 Z" fill="#f47230"/>
+<text x="447.8" y="114.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="600">3.57</text>
+<text x="682.4" y="115.0" font-size="13" text-anchor="start" fill="#191919" font-weight="600">+4.29 ms</text>
+<text x="118.0" y="173.0" font-size="14" text-anchor="end" fill="#191919" font-weight="400">PQC 검증 포함</text>
+<rect x="130.0" y="156.0" width="117.3" height="24.0" fill="#257de0"/>
+<text x="188.7" y="172.5" font-size="12" text-anchor="middle" fill="#ffffff" font-weight="600">0.94 (24%)</text>
+<path d="M249.3,156.0 H629.8 Q633.8,156.0 633.8,160.0 V176.0 Q633.8,180.0 629.8,180.0 H249.3 Z" fill="#f47230"/>
+<text x="441.5" y="172.5" font-size="12" text-anchor="middle" fill="#191919" font-weight="600">3.03</text>
+<text x="641.8" y="173.0" font-size="13" text-anchor="start" fill="#191919" font-weight="600">+3.97 ms</text>
+<text x="24.0" y="272.0" font-size="11.5" text-anchor="start" fill="#666666" font-weight="400">전체 증가분은 1:1 본 측정의 계산 구간 합(고전과의 차이), 순수 연산은 같은 연산을 따로 반복 호출해 잰 값(40회)이다. 노트북(Docker) 측정.</text>
+</svg>

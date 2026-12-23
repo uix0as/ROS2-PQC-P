@@ -1,0 +1,76 @@
+파일: logs/pi5_bench40/bench.csv
+
+[1] 연산별 중앙값 (ms)
+  조합        역할        연산              구간          반복 호출    첫 호출(spin)    첫 호출(idle)
+  classical replier   cert_parse      T3-T4       0.084         0.125         0.185
+  classical replier   cert_verify     T3-T4       0.241         0.288         0.444
+  classical replier   ec_pub_import   T3-T4       0.013         0.015         0.024
+  classical replier   ec_keygen       T3-T4       0.050         0.090         0.133
+  classical replier   ec_pub_export   T3-T4       0.036         0.043         0.067
+  classical replier   sig_sign        T3-T4       0.066         0.081         0.123
+  classical replier   sig_verify      T7-T8       0.195         0.200         0.318
+  classical replier   ecdh_derive     T7-T8       0.185         0.218         0.344
+  classical initiator ec_keygen       T1-T2       0.051         0.118         0.167
+  classical initiator ec_pub_export   T1-T2       0.036         0.046         0.070
+  classical initiator cert_parse      T5-T6       0.084         0.104         0.156
+  classical initiator cert_verify     T5-T6       0.239         0.280         0.431
+  classical initiator sig_verify      T5-T6       0.195         0.200         0.317
+  classical initiator ec_pub_import   T5-T6       0.013         0.014         0.022
+  classical initiator sig_sign        T5-T6       0.066         0.080         0.122
+  classical initiator ecdh_derive     T5-T6       0.186         0.219         0.346
+
+  pq        initiator kem_keygen      T1-T2       0.039         0.888         1.373
+  pq        initiator kem_pub_export  T1-T2       0.002         0.005         0.006
+  pq        initiator cert_parse      T5-T6       0.110         0.153         0.232
+  pq        initiator cert_verify     T5-T6       0.002         0.005         0.007
+  pq        initiator sig_verify      T5-T6       0.225         0.672         1.050
+  pq        initiator kem_decaps      T5-T6       0.040         0.163         0.255
+  pq        initiator sig_sign        T5-T6       0.841         0.995         1.411
+  pq        replier   cert_parse      T3-T4       0.109         0.156         0.236
+  pq        replier   cert_verify     T3-T4       0.001         0.005         0.006
+  pq        replier   kem_pub_import  T3-T4       0.019         0.335         0.522
+  pq        replier   kem_encaps      T3-T4       0.043         0.186         0.284
+  pq        replier   sig_sign        T3-T4       0.841         1.911         2.680
+  pq        replier   sig_verify      T7-T8       0.224         0.235         0.372
+
+  pq_verify initiator kem_keygen      T1-T2       0.039         0.892         1.386
+  pq_verify initiator kem_pub_export  T1-T2       0.002         0.005         0.006
+  pq_verify initiator cert_parse      T5-T6       0.114         0.148         0.227
+  pq_verify initiator cert_verify     T5-T6       0.260         0.315         0.491
+  pq_verify initiator sig_verify      T5-T6       0.224         0.623         0.986
+  pq_verify initiator kem_decaps      T5-T6       0.041         0.163         0.254
+  pq_verify initiator sig_sign        T5-T6       0.841         0.667         1.394
+  pq_verify replier   cert_parse      T3-T4       0.113         0.153         0.234
+  pq_verify replier   cert_verify     T3-T4       0.259         0.316         0.496
+  pq_verify replier   kem_pub_import  T3-T4       0.019         0.307         0.474
+  pq_verify replier   kem_encaps      T3-T4       0.043         0.183         0.282
+  pq_verify replier   sig_sign        T3-T4       0.842         1.594         2.845
+  pq_verify replier   sig_verify      T7-T8       0.224         0.233         0.371
+
+[2] 구간별 합의 중앙값 (ms)
+  조합        구간          반복 호출    첫 호출(spin)    첫 호출(idle)        핸드셰이크 실측
+  classical T1-T2       0.087         0.164         0.237           0.333
+  classical T3-T4       0.490         0.644         0.992           1.023
+  classical T5-T6       0.784         0.900         1.406           1.406
+  classical T7-T8       0.381         0.419         0.665           0.666
+  classical 합           1.741         2.128         3.301           3.428
+
+  pq        T1-T2       0.041         0.892         1.380           1.581
+  pq        T3-T4       1.013         2.590         3.646           3.998
+  pq        T5-T6       1.218         2.002         2.782           3.559
+  pq        T7-T8       0.224         0.235         0.372           0.933
+  pq        합           2.496         5.718         8.179          10.071
+
+  pq_verify T1-T2       0.042         0.897         1.393           1.507
+  pq_verify T3-T4       1.277         2.565         4.328           4.116
+  pq_verify T5-T6       1.480         1.937         3.368           3.125
+  pq_verify T7-T8       0.224         0.233         0.371           0.332
+  pq_verify 합           3.023         5.631         9.458           9.080
+
+[3] 계산 구간 합: 고전 대비 증가량 (ms)
+    구간 합의 실측값이 첫 호출(spin: CPU를 깨운 뒤)과 첫 호출(idle: 0.3초 쉰 뒤) 사이에 있는 조합: pq_verify (1/3)
+    실제 핸드셰이크 직전의 CPU 상태를 벤치마크가 정확히 재현하지 못하므로 덧셈으로 나누지 않는다.
+  조합             반복 호출    첫 호출(spin)    첫 호출(idle)        핸드셰이크 실측     반복÷실측    실측÷첫(spin)
+  classical       (기준)                                                                1.61
+  pq            +0.755        +3.590        +4.879          +6.643       11%          1.76
+  pq_verify     +1.282        +3.504        +6.158          +5.652       23%          1.61

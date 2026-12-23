@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 452" width="860" height="452" font-family="'Apple SD Gothic Neo','Pretendard','Noto Sans KR',sans-serif">
+<rect width="860" height="452" fill="#ffffff"/>
+<text x="24.0" y="30.0" font-size="17" text-anchor="start" fill="#191919" font-weight="600">참여자 수에 따른 인증 1건의 계산과 대기 (중앙값, 조건별 30회)</text>
+<rect x="24.0" y="48.0" width="12.0" height="12.0" fill="#257de0"/>
+<text x="42.0" y="58.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400">계산</text>
+<rect x="92.0" y="48.0" width="12.0" height="12.0" fill="#f47230"/>
+<text x="110.0" y="58.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400">대기</text>
+<text x="200.0" y="58.0" font-size="13" text-anchor="start" fill="#666666" font-weight="400">막대 위 숫자는 인증 시간에서 대기가 차지하는 비율</text>
+<text x="180.0" y="96.0" font-size="14" text-anchor="middle" fill="#191919" font-weight="600">고전</text>
+<line x1="64.0" y1="354.0" x2="296.0" y2="354.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56.0" y="358.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400">0</text>
+<line x1="64.0" y1="306.8" x2="296.0" y2="306.8" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56.0" y="310.8" font-size="12" text-anchor="end" fill="#666666" font-weight="400">20</text>
+<line x1="64.0" y1="259.6" x2="296.0" y2="259.6" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56.0" y="263.6" font-size="12" text-anchor="end" fill="#666666" font-weight="400">40</text>
+<line x1="64.0" y1="212.4" x2="296.0" y2="212.4" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56.0" y="216.4" font-size="12" text-anchor="end" fill="#666666" font-weight="400">60</text>
+<line x1="64.0" y1="165.2" x2="296.0" y2="165.2" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56.0" y="169.2" font-size="12" text-anchor="end" fill="#666666" font-weight="400">80</text>
+<line x1="64.0" y1="118.0" x2="296.0" y2="118.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56.0" y="122.0" font-size="12" text-anchor="end" fill="#666666" font-weight="400">100</text>
+<rect x="81.0" y="345.9" width="24.0" height="8.1" fill="#257de0"/>
+<path d="M81.0,343.9 V343.9 Q81.0,344.3 80.6,344.3 H105.4 Q105.0,344.3 105.0,343.9 V343.9 Z" fill="#f47230"/>
+<text x="93.0" y="337.3" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">17%</text>
+<text x="93.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">2</text>
+<rect x="139.0" y="347.4" width="24.0" height="6.6" fill="#257de0"/>
+<path d="M139.0,345.4 V344.7 Q139.0,340.7 143.0,340.7 H159.0 Q163.0,340.7 163.0,344.7 V345.4 Z" fill="#f47230"/>
+<text x="151.0" y="333.7" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">49%</text>
+<text x="151.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">4</text>
+<rect x="197.0" y="346.2" width="24.0" height="7.8" fill="#257de0"/>
+<path d="M197.0,344.2 V329.4 Q197.0,325.4 201.0,325.4 H217.0 Q221.0,325.4 221.0,329.4 V344.2 Z" fill="#f47230"/>
+<text x="209.0" y="318.4" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">69%</text>
+<text x="209.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">8*</text>
+<rect x="255.0" y="335.6" width="24.0" height="18.4" fill="#257de0"/>
+<path d="M255.0,333.6 V227.1 Q255.0,223.1 259.0,223.1 H275.0 Q279.0,223.1 279.0,227.1 V333.6 Z" fill="#f47230"/>
+<text x="267.0" y="216.1" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">82%</text>
+<text x="267.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">16*</text>
+<text x="180.0" y="394.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">참여자 수</text>
+<text x="438.0" y="96.0" font-size="14" text-anchor="middle" fill="#191919" font-weight="600">PQC 원본</text>
+<line x1="322.0" y1="354.0" x2="554.0" y2="354.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="322.0" y1="306.8" x2="554.0" y2="306.8" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="322.0" y1="259.6" x2="554.0" y2="259.6" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="322.0" y1="212.4" x2="554.0" y2="212.4" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="322.0" y1="165.2" x2="554.0" y2="165.2" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="322.0" y1="118.0" x2="554.0" y2="118.0" stroke="#e6e6e6" stroke-width="1"/>
+<rect x="339.0" y="330.3" width="24.0" height="23.7" fill="#257de0"/>
+<path d="M339.0,328.3 V328.3 Q339.0,328.3 339.0,328.3 H363.0 Q363.0,328.3 363.0,328.3 V328.3 Z" fill="#f47230"/>
+<text x="351.0" y="321.3" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">8%</text>
+<text x="351.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">2</text>
+<rect x="397.0" y="338.4" width="24.0" height="15.6" fill="#257de0"/>
+<path d="M397.0,336.4 V330.1 Q397.0,326.1 401.0,326.1 H417.0 Q421.0,326.1 421.0,330.1 V336.4 Z" fill="#f47230"/>
+<text x="409.0" y="319.1" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">46%</text>
+<text x="409.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">4</text>
+<rect x="455.0" y="338.8" width="24.0" height="15.2" fill="#257de0"/>
+<path d="M455.0,336.8 V306.3 Q455.0,302.3 459.0,302.3 H475.0 Q479.0,302.3 479.0,306.3 V336.8 Z" fill="#f47230"/>
+<text x="467.0" y="295.3" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">65%</text>
+<text x="467.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">8*</text>
+<rect x="513.0" y="319.2" width="24.0" height="34.8" fill="#257de0"/>
+<path d="M513.0,317.2 V162.9 Q513.0,158.9 517.0,158.9 H533.0 Q537.0,158.9 537.0,162.9 V317.2 Z" fill="#f47230"/>
+<text x="525.0" y="151.9" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">78%</text>
+<text x="525.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">16*</text>
+<text x="438.0" y="394.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">참여자 수</text>
+<text x="696.0" y="96.0" font-size="14" text-anchor="middle" fill="#191919" font-weight="600">PQC 검증 포함</text>
+<line x1="580.0" y1="354.0" x2="812.0" y2="354.0" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="580.0" y1="306.8" x2="812.0" y2="306.8" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="580.0" y1="259.6" x2="812.0" y2="259.6" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="580.0" y1="212.4" x2="812.0" y2="212.4" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="580.0" y1="165.2" x2="812.0" y2="165.2" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="580.0" y1="118.0" x2="812.0" y2="118.0" stroke="#e6e6e6" stroke-width="1"/>
+<rect x="597.0" y="331.6" width="24.0" height="22.4" fill="#257de0"/>
+<path d="M597.0,329.6 V329.6 Q597.0,329.5 597.0,329.5 H621.0 Q621.0,329.5 621.0,329.6 V329.6 Z" fill="#f47230"/>
+<text x="609.0" y="322.5" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">9%</text>
+<text x="609.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">2</text>
+<rect x="655.0" y="338.1" width="24.0" height="15.9" fill="#257de0"/>
+<path d="M655.0,336.1 V327.6 Q655.0,323.6 659.0,323.6 H675.0 Q679.0,323.6 679.0,327.6 V336.1 Z" fill="#f47230"/>
+<text x="667.0" y="316.6" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">47%</text>
+<text x="667.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">4</text>
+<rect x="713.0" y="336.3" width="24.0" height="17.7" fill="#257de0"/>
+<path d="M713.0,334.3 V300.9 Q713.0,296.9 717.0,296.9 H733.0 Q737.0,296.9 737.0,300.9 V334.3 Z" fill="#f47230"/>
+<text x="725.0" y="289.9" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">67%</text>
+<text x="725.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">8*</text>
+<rect x="771.0" y="313.1" width="24.0" height="40.9" fill="#257de0"/>
+<path d="M771.0,311.1 V140.0 Q771.0,136.0 775.0,136.0 H791.0 Q795.0,136.0 795.0,140.0 V311.1 Z" fill="#f47230"/>
+<text x="783.0" y="129.0" font-size="12.5" text-anchor="middle" fill="#191919" font-weight="600">78%</text>
+<text x="783.0" y="372.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">16*</text>
+<text x="696.0" y="394.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">참여자 수</text>
+<text transform="rotate(-90 18 236.0)" x="18.0" y="236.0" font-size="12" text-anchor="middle" fill="#666666" font-weight="400">인증 1건당 시간 (ms)</text>
+<text x="24.0" y="420.0" font-size="11.5" text-anchor="start" fill="#666666" font-weight="400">막대 높이는 계산 중앙값과 대기 중앙값을 쌓은 것이다(실행별 중앙값들의 중앙값). 참여자 N개는 N(N−1)/2건의 인증을 동시에 수행한다.</text>
+<text x="24.0" y="438.0" font-size="11.5" text-anchor="start" fill="#666666" font-weight="400">* 8, 16개는 프로세스 수가 CPU 수(4)를 넘는 조건이다. Raspberry Pi 5 측정.</text>
+</svg>

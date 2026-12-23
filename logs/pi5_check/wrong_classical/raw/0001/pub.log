@@ -1,0 +1,6 @@
+[11:54:15.314] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[11:54:15.314] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: ecdh_p256
+[11:54:15.314] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 2
+[11:54:15.314] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: prime256v1
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...

@@ -1,0 +1,2 @@
+run,round,pos,condition,status,initiator,pub_exit,sub_exit,received,T1_ns,T2_ns,T3_ns,T4_ns,T5_ns,T6_ns,T7_ns,T8_ns,cpu_T1T2_ns,cpu_T3T4_ns,cpu_T5T6_ns,cpu_T7T8_ns,builtin_ms,stamp_cost_ns,load1,temp_c,freq_khz
+1,1,1,pq,ok,sub,0,0,1,0,1715235,1873440,7712298,7940411,13788270,14325589,15266596,1698777,5839111,5848092,941278,15.274262,3713,0.05,48.0,2200000

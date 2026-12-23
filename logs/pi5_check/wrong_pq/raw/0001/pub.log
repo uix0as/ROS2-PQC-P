@@ -1,0 +1,9 @@
+[11:54:37.397] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[11:54:37.397] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[11:54:37.397] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[11:54:37.397] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Waiting for a reader to be discovered ...
+Verifying certificate with verify_flags: 0
+=== [Publisher]  Writing : Message (1, Hello World)
+Shared memory deleted

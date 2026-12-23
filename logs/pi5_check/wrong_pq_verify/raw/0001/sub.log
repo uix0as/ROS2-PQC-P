@@ -1,0 +1,27 @@
+[11:54:38.393] [32mINFO [0m PQ-DDS init_authentication(): Entering init_authentication
+[11:54:38.393] [32mINFO [0m PQ-DDS init_authentication():   Compile-time selected KEM: mlkem512
+[11:54:38.393] [32mINFO [0m PQ-DDS init_authentication():   Default KEM algorithm kind: 3
+[11:54:38.393] [32mINFO [0m PQ-DDS init_authentication():   Default KEM OpenSSL name: mlkem512
+Verifying certificate with verify_flags: 0
+
+=== [Subscriber] Waiting for a sample ...
+1797994479.922587 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994479.922887 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994480.921401 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994480.921752 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994481.921438 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994481.921774 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994482.921583 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994482.921908 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994483.921699 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994483.922020 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994484.921814 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994484.922131 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994485.921946 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994485.922272 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994486.922071 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994486.922423 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994487.922217 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994487.922558 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994488.922332 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)
+1797994488.922674 [0]        fsm: Begin handshake reply failed: Certificate not valid: error: unable to get local issuer certificate; subject: /C=CA/ST=ON/L=Waterloo/O=UC3M/OU=Engineering/CN=Entity Certificate/emailAddress=entity@uc3m.com(code: 200)

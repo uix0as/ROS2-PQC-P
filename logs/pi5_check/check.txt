@@ -1,0 +1,20 @@
+환경 확인 결과
+시각: 2026-12-23T11:53:59+09:00
+기계: Raspberry Pi 5 Model B Rev 1.0 / aarch64 / 커널 6.8.0-1064-raspi / CPU 4개
+CPU 주파수 설정: ondemand (1500000~2400000 kHz)
+온도: 47.4 °C, 전압 부족·속도 제한 기록: Can't open device file: /dev/vcio
+Try creating a device file with: sudo mknod /dev/vcio c 100 0
+플러그인 sha256 앞 16자리: classical=0dea1f62898ae4e3, pq=25a601a70200455a, pq_verify=368884dbfd8264b6
+
+시험                          기대                실제                                                판정
+맞는 인증서 / classical          성공 2회             ok, ok                                            일치
+맞는 인증서 / pq                 성공 2회             ok, ok                                            일치
+맞는 인증서 / pq_verify          성공 2회             ok, ok                                            일치
+틀린 인증서 / classical          거부                수신 0, fail:exit;missing_T1+T2+T3+T4+T5+T6+T7+T    일치
+틀린 인증서 / pq                 통과(확인 안 함)        수신 1, ok                                          일치
+틀린 인증서 / pq_verify          거부                수신 0, fail:exit;missing_T1+T2+T3+T4+T5+T6+T7+T    일치
+
+고정 계산 확인 (ms, 20회 중앙값 / 최댓값)
+  시작 직후: 2.32 / 2.37
+  CPU를 깨운 뒤: 2.26 / 2.28
+  비율(시작 직후 ÷ 깨운 뒤): 1.03

@@ -1,0 +1,2 @@
+run,round,pos,condition,status,initiator,pub_exit,sub_exit,received,T1_ns,T2_ns,T3_ns,T4_ns,T5_ns,T6_ns,T7_ns,T8_ns,cpu_T1T2_ns,cpu_T3T4_ns,cpu_T5T6_ns,cpu_T7T8_ns,builtin_ms,stamp_cost_ns,load1,temp_c,freq_khz
+1,1,1,pq_verify,fail:exit;missing_T1+T2+T3+T4+T5+T6+T7+T8;no_trace_pub;no_trace_sub;not_received,,timeout,timeout,0,,,,,,,,,,,,,,,0.05,48.0,2300000

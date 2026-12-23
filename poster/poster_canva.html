@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>포스터 내용 (Canva로 가져갈 판)</title>
+<!--
+  Canva에 올려서 고치기 위한 판이다. 꾸밈은 최소로 하고 글과 그림만 자리를 잡아 두었다.
+  A0 세로(841 × 1189 mm). 그림은 poster/assets/ 의 PNG(가로 3440 px).
+  PDF로 만들기: bash poster/build.sh poster_canva
+-->
+<style>
+  @page { size: 841mm 1189mm; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    width: 841mm; height: 1189mm; overflow: hidden; background: #fff; color: #111;
+    font-family: "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+    font-size: 9.4mm; line-height: 1.5; word-break: keep-all; overflow-wrap: break-word;
+    padding: 34mm 36mm 0;
+  }
+  h1 { margin: 0; font-size: 26mm; line-height: 1.22; font-weight: 800; }
+  .sub { margin-top: 7mm; font-size: 11.5mm; color: #444; }
+  .author { margin-top: 5mm; font-size: 11.5mm; font-weight: 700; }
+  main { display: grid; grid-template-columns: 1fr 1fr; gap: 22mm; margin-top: 20mm; }
+  h2 { margin: 0 0 5mm; font-size: 14.5mm; line-height: 1.28; font-weight: 800; }
+  section { margin-bottom: 15mm; }
+  p { margin: 0 0 4mm; }
+  ul { margin: 0; padding-left: 9mm; }
+  li { margin-bottom: 3.2mm; }
+  img { display: block; width: 100%; height: auto; margin: 2mm 0 6mm; }
+  .c { color: #257de0; font-weight: 800; }
+  .w { color: #d9570f; font-weight: 800; }
+  .hyp { background: #eef4fc; border-radius: 4mm; padding: 6mm 8mm; margin-top: 5mm; font-weight: 700; }
+  .todo { background: #fff3a8; border-radius: 4mm; padding: 6mm 8mm; }
+  .refs { font-size: 6.2mm; line-height: 1.4; color: #333; }
+  .refs p { margin-bottom: 1.2mm; }
+</style>
+</head>
+<body>
+
+<h1>Raspberry Pi 5 기반 ROS 2 DDS Security의<br>PQC 핸드셰이크 성능 재현 및 병목 분석</h1>
+<div class="sub">양자내성암호(PQC)를 적용하면 인증의 어느 부분이 느려지는가</div>
+<div class="author">[소속 · 이름]</div>
+
+<main>
+<div>
+
+<section>
+  <h2>왜 이 연구인가</h2>
+  <ul>
+    <li>양자컴퓨터에 대비해 공개키 암호를 양자내성암호(PQC)로 바꿔야 한다. 오래 기밀을 지켜야 하는 시스템일수록 전환이 급하다[1].</li>
+    <li>ROS 2는 DDS Security로 참여자끼리 서로를 인증한다. PQC를 쓰면 이 인증(핸드셰이크)이 느려진다.</li>
+    <li>선행 연구[2]는 얼마나 느려지는지를 보였다. 본 연구는 공개 구현체[3]로 이를 부분 재현하고, 어디에서 느려지는지를 <span class="c">계산</span>과 <span class="w">대기</span>로 나누어 본다.</li>
+  </ul>
+  <div class="hyp">가설: 참여자가 둘일 때는 암호 연산이, 참여자가 늘어나면 대기가 지연을 지배할 것이다.</div>
+</section>
+
+<section>
+  <h2>어떻게 쟀는가</h2>
+  <img src="assets/fig1_handshake.png" alt="인증 세 단계와 측정 지점">
+  <ul>
+    <li>CycloneDDS 0.10.5의 인증 플러그인 PQSec-DDS v0.1.0을 원래 상태로 먼저 확인한 뒤, 인증 함수의 시작과 끝 여덟 곳(T1~T8)에 시각 기록만 추가하였다.</li>
+    <li>고전(ECDH·ECDSA P-256)과 PQC(ML-KEM-512·ML-DSA-44)를 비교하였다. PQC 빌드는 인증서 발급자를 검증하지 않아, 검증을 되살린 조합까지 세 가지를 쟀다.</li>
+    <li>회차마다 순서를 무작위로 섞고 매번 프로그램을 새로 실행하였다. 실패도 기록하였다. 대표값은 중앙값이다.</li>
+    <li>장비는 노트북(Docker, CPU 8개)과 Raspberry Pi 5(CPU 4개)이며, 두 장비의 플러그인 파일은 같다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>결과 1. PQC는 약 2.5배 느렸지만, 암호 연산 자체는 그 일부였다</h2>
+  <img src="assets/fig2_one_to_one.png" alt="1:1 인증의 구간별 시간">
+  <ul>
+    <li>1:1 인증의 중앙값은 고전 2.98 ms, PQC 7.75 ms였다(노트북, 조합당 200회, 실패 0).</li>
+    <li>늘어난 시간의 약 98%가 <span class="c">계산</span> 구간에 있었다. 메시지가 5.7배 커졌어도 전달 시간은 0.10 ms만 늘었다.</li>
+    <li>암호 연산만 따로 재면 늘어난 계산 시간의 <b>17~24%</b>였다. 나머지의 원인은 확정하지 못하였다.</li>
+  </ul>
+  <img src="assets/fig3_crypto_share.png" alt="늘어난 계산 시간 중 순수 암호 연산의 몫" style="margin-top:6mm">
+</section>
+
+<section class="refs">
+  <p>[1] NIST IR 8547, Transition to Post-Quantum Cryptography Standards, 2026.</p>
+  <p>[2] 지찬웅, 김제인, 서승현, "ROS2 환경에서의 PQC 기반 DDS 핸드셰이크 성능 분석", 정보보호학회논문지, 36(3), 2026.</p>
+  <p>[3] PQSec-DDS v0.1.0 공개 저장소.　[4] NSA, Commercial National Security Algorithm Suite 2.0.</p>
+</section>
+
+</div>
+<div>
+
+<section>
+  <h2>결과 2. 노트북에서 참여자가 8개가 되면 시간의 73%가 대기였다</h2>
+  <img src="assets/fig4_participants.png" alt="참여자 수에 따른 계산과 대기">
+  <ul>
+    <li>PQC에서 참여자가 2 → 8개로 늘면 <span class="w">대기</span>는 1.06 → 7.15 ms로 늘고 <span class="c">계산</span>은 6.35 → 2.42 ms로 줄었다. 병목이 대기로 바뀌었다(가설 지지).</li>
+    <li>같은 전환이 고전 암호에서도 4개부터 나타났다. PQC만의 현상이 아니며, PQC는 대기를 더 키웠다.</li>
+    <li>시간이 비례보다 빠르게 늘어난다는 예상은 8개 이하에서 지지되지 않았다.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>결과 3. Raspberry Pi 5에서도 모양은 같았으나, 전환은 확인되지 않았다</h2>
+  <img src="assets/fig5_laptop_vs_pi5.png" alt="노트북과 Pi 5의 1:1 인증 시간">
+  <ul>
+    <li>1:1 인증의 중앙값은 고전 4.13 ms, PQC 11.51 ms(2.79배)였다. 노트북보다 1.4~1.5배 오래 걸렸으나 모양은 같았다. 늘어난 시간의 약 98%가 <span class="c">계산</span>이었고, 암호 연산 자체는 그중 11~23%였다(조합당 200회, 실패 0).</li>
+    <li>참여자가 2 → 4개로 늘면 <span class="w">대기</span> 비율은 8% → 46%로 커졌다(노트북 14% → 47%). 그러나 CPU가 충분한 4개까지는 계산(6.59 ms)이 대기(5.22 ms)보다 컸다. 전환은 노트북에서만 관찰되었다.</li>
+    <li>Pi 5는 CPU가 4개여서 8개 이상은 CPU가 부족한 조건이다. 이 조건은 근거로 쓰지 않았으며, 이 기준은 결과를 보기 전에 정하였다.</li>
+  </ul>
+  <img src="assets/fig6_pi5_participants.png" alt="Pi 5에서 참여자 수에 따른 계산과 대기" style="margin-top:6mm">
+</section>
+
+<section>
+  <h2>결론과 한계</h2>
+  <ul>
+    <li>두 장비 모두에서 PQC의 인증 비용은 알고리즘의 속도만으로 평가할 수 없었다. 암호 기능의 첫 사용, 인증을 처리하는 구조, 동시에 인증하는 참여자 수가 함께 좌우하였다.</li>
+    <li>향후 국방 무인체계처럼 오래 기밀을 지켜야 하는 분야에 ROS 2와 PQC를 적용하는 경우를 가정하면, 이 방법으로 설계 단계에서 인증 시간을 미리 점검할 수 있다. 실제 체계에 대한 검증은 아니다.</li>
+    <li>한계: 가장 낮은 보안 수준의 조합 하나만 다루었고[4], 한 컴퓨터 안에서 측정하였으며, ROS 2 노드 수준은 확인하지 않았다. 선행 연구의 수치와 직접 비교할 수 없다.</li>
+  </ul>
+</section>
+
+</div>
+</main>
+
+</body>
+</html>
